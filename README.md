@@ -1,10 +1,8 @@
-# SentinelMesh: 
-> Solution Description, Cost, and Coverage
+# SentinelMesh: Solution Description, Cost, and Coverage
 
 <p align="center">
   <img src="assets/logo/sentinelmesh-logo.svg" alt="SentinelMesh logo" width="360">
 </p>
-
 
 Personal documentation repository for my participation in the **Climate Founders Track**, the climate tech edition of UNDP ICPSD's Virtual Digital Business Pre-Incubation (VDBI) programme.
 
@@ -14,10 +12,7 @@ Personal documentation repository for my participation in the **Climate Founders
 
 **Programme dates:** Fri 6 Nov – Wed 16 Dec 2026.
 
-
-**Status**: 🔄 In progress — problem and solution defined, Sessions 2–6 complete, MVP test design ready, customer discovery underway.
-
-
+**Status:** 🔄 In progress — Sessions 2–7 complete, Business Model Canvas drafted, customer discovery underway.
 
 ---
 
@@ -62,7 +57,7 @@ Issued after Demo Day only if **all three** are met:
 
 ## 2. My Venture: SentinelMesh
 
-**Tagline:** [suggested: *Monitoring without infrastructure.*]
+**Tagline:** *Monitoring without infrastructure.*
 
 ### The climate problem
 
@@ -102,7 +97,7 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 
 ### Primary customer for the pitch
 
-[To be confirmed — recommend: **forest rangers and environmental agencies**, with wildfire early warning as the lead problem. Secondary users: farmers and agricultural cooperatives, researchers and universities.]
+**Forest rangers and environmental agencies** — wildfire early warning is the lead problem. **Named alert recipient:** the duty dispatcher in the Civil Defence forest-fire operations room (per Session 2 v1.1). Secondary users: farmers and agricultural cooperatives, researchers and universities.
 
 ### Users, needs and value
 
@@ -117,7 +112,7 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 - **War-affected infrastructure:** Syria's communication and power networks are severely damaged; SentinelMesh provides an independent solution.
 - **Climate threats:** wildfires and droughts are increasing; early warning systems save lives and livelihoods.
 - **Agricultural support:** farmers need real-time data to make informed decisions.
-- **Low cost, high impact:** a single node costs roughly $50, making it accessible for NGOs, researchers and communities.
+- **Low cost, high impact:** a single node costs roughly $50–$110, making it accessible for NGOs, researchers and communities.
 
 ---
 
@@ -159,8 +154,8 @@ A single Edge Node with the antenna module can transmit approximately 1 km to a 
 
 | Specification | Value |
 |---|---|
-| Edge Node cost | $80 – $110 |
-| Backbone Node cost | $50 – $70 |
+| Edge Node cost | $40 – $50 |
+| Backbone Node cost | $25 – $35 |
 | Range (LOS, with antenna) | ~1.2 km |
 | Range (NLOS, with antenna) | ~400 m |
 | Power source | Solar panel + 18650 battery (off-grid) |
@@ -180,14 +175,44 @@ A single Edge Node with the antenna module can transmit approximately 1 km to a 
 
 ---
 
-## 5. What I Expect to End With
+## 5. Business Model Canvas (Session 7 output)
+
+Drafted from the HP LIFE *Business Models for Entrepreneurs* session and the Climate Founders Track *Building Your Climate Business Case* session (Dr Amani Mohamed Ali, with guest speaker Paula Quintas on climate innovation cases from Brazil). Filled in the 9-block order from the HP LIFE tool; assumptions circled as the three riskiest are listed at the end.
+
+| Block | Content |
+|---|---|
+| **1 · Customer Segments** | Primary: **Ministry of Emergency and Disaster Management, GORS/FIRMO, Civil Defence forest-fire operations** (duty dispatcher as named recipient). Secondary: farmers and agricultural cooperatives; ecological researchers and universities. |
+| **2 · Value Propositions** | **For the duty dispatcher:** an alert from first smoke that arrives faster than a citizen call or a patrol sighting, with a location and an image. **For agencies:** a monitoring network that works where cellular and grid power do not. **For farmers/researchers:** the same nodes also log herds, wildlife, soil and weather — one deployment, multiple monitoring needs. |
+| **3 · Channels** | Direct engagement with agencies (tenders, pilots), the UNDP/ICPSD network, university partnerships for field validation, and an on-site deployment team for installation and training. |
+| **4 · Customer Relationships** | Pilot partnership with a named dispatcher team; training and workflow integration; a support/maintenance contract; co-development of alert formats with the operations room. |
+| **5 · Revenue Streams** | (a) Hardware sale per node pair (Edge + Backbone); (b) an annual **monitoring-as-a-service subscription** covering maintenance, data hosting and model updates; (c) optional grant/donor-funded deployments for NGOs. |
+| **6 · Key Resources** | The ESP32-CAM/solar node design and firmware; the YOLO smoke model; the mesh + dashboard stack; the deployment and field-support team. |
+| **7 · Key Activities** | Hardware assembly and QA; model training and validation; deployment and site survey; mesh operations and maintenance; alert workflow integration with the dispatcher. |
+| **8 · Key Partners** | Component suppliers (ESP32, solar, batteries); a local university or research partner for field validation; UNDP/ICPSD and climate donors; Civil Defence as the operational partner. |
+| **9 · Cost Structure** | Node bill of materials ($80–$110 Edge, $50–$70 Backbone); assembly and QA labour; field deployment and transport; model development and compute; cloud hosting; support and maintenance. |
+
+**Three riskiest assumptions on the canvas (circled):**
+
+1. **A1 — Technical:** the edge camera + YOLO detects smoke at ≥ 80% recall and ≤ 20% false positives at 50–100 m daylight (Session 3/4 test).
+2. **A3 — Demand:** the duty dispatcher acts on the alert without independent verification (Session 4/6 test).
+3. **A4 — Viability:** the agency's procurement budget covers the per-node cost and the annual subscription (Session 4 v1.1 label; priced in Session 8).
+
+**Positioning sentence (Session 7 output):**
+
+> *SentinelMesh sells forest-protection agencies a solar-powered mesh that turns the first minutes of a fire into a located, image-backed alert on the duty dispatcher's dashboard — and, on the same hardware, gives farmers and researchers field data where no other monitoring reaches.*
+
+**How this connects to Session 8 (pricing and cash plan):** the subscription line in Revenue Streams and the per-node cost in Cost Structure are the two numbers Session 8 will turn into a provisional price, unit economics and a 12-month cash plan. The three circled assumptions are the ones the pricing model must survive — A1 and A3 are already scheduled for test, and A4 becomes the procurement review.
+
+---
+
+## 6. What I Expect to End With
 
 By the end of the programme (Wed 16 Dec 2026), I expect to have:
 
 1. A **complete venture workbook** — one section per session, built on real customer evidence.
-2. A **validated problem and customer segment** — a primary user (forest rangers / environmental agencies, or farmers) with an evidence log of interviews.
+2. A **validated problem and customer segment** — a primary user (forest rangers / environmental agencies) with an evidence log of interviews.
 3. A **tested MVP hypothesis** — a one-page MVP test plan and, ideally, a working demonstration of two ESP32 nodes (1 Edge + 1 Backbone) with sensors and AI, relaying data over the mesh.
-4. A **credible climate impact claim**, with a baseline, boundaries and at least two measurable indicators.
+4. A **credible climate impact claim**, with a baseline, boundaries and at least two measurable indicators (Session 6 v1.1: T_obs → T_detect → T_receipt; hectares burned per event).
 5. A **business model, pricing and 12-month cash plan**, plus a milestone-based funding strategy with two funding routes.
 6. A **final pitch deck** (8–10 slides) covering problem, solution, impact, evidence, business model, competition, team, and next milestone/ask.
 7. A **90-day action plan** for after Demo Day.
@@ -196,7 +221,7 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 
 ---
 
-## 6. Expected Deliverables
+## 7. Expected Deliverables
 
 | Deliverable | Description |
 |---|---|
@@ -204,11 +229,12 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 | Mesh network demo | Proof-of-concept showing data relay between nodes |
 | Dashboard | Web interface for real-time monitoring and alerts |
 | Documentation | Full technical documentation, setup guide and code repository |
+| Business model page | Completed Business Model Canvas + positioning sentence (Session 7) |
 | Final presentation | Slides and live demo for the capstone review |
 
 ---
 
-## 7. My Personal Task List
+## 8. My Personal Task List
 
 ### Before Friday 6 November
 
@@ -230,7 +256,7 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 ### Mentoring
 
 - [x] Book Round 1 session (9–13 Nov)
-- [ ] Book Round 2 session (23–27 Nov)
+- [x] Book Round 2 session (23–27 Nov)
 - [ ] Book Round 3 session (7–11 Dec)
 - [ ] Prepare materials + 2 concrete questions before each session
 
@@ -238,6 +264,7 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 
 - [ ] Attend masterclasses from Week 2 (dates in cohort channel)
 - [x] Complete Session 5 required courses: *AI for Business Professionals* (HP LIFE) & *AI Fundamentals: Core Concepts & Principles* (HP AI Foundry / edX)
+- [x] Complete Session 7 HP LIFE course: *Business Models for Entrepreneurs*
 
 ### Final submission & Demo Day
 
@@ -247,7 +274,7 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 
 ---
 
-## 8. Session Tracker
+## 9. Session Tracker
 
 Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
@@ -256,10 +283,10 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 1 | Fri 6 Nov | Onboarding and programme introduction | — | ✅ Done | — |
 | 2 | Wed 11 Nov | Climate action categories and project examples | Session README (homework answer), value proposition, interview guide | ✅ Done | `sessions/02-customer-discovery/` |
 | 3 | Fri 13 Nov | Climate problem, first customer and MVP test design | One-page RAT plan (problem, customer, riskiest assumption A1, test, thresholds, decision rule) | ✅ Done | `sessions/03-mvp-test-plan/` |
-| 4 | Wed 18 Nov | Riskiest assumption and MVP test design: follow-up | Ranked 3 assumptions (A1 Technical 25, A2 Demand 20, A3 Viability 16), A1 test plan & assumption map | ✅ Done | `sessions/04-riskiest-assumption/` |
+| 4 | Wed 18 Nov | Riskiest assumption and MVP test design: follow-up | Ranked assumptions (A1 Technical 25, A2 Mesh relay 20, A3 Dispatcher 20, A4 Viability 16), test plan & assumption map | ✅ Done | `sessions/04-riskiest-assumption/` |
 | 5 | Fri 20 Nov | AI Foundations for Climate Founders | Completed *AI for Business Professionals* (HP LIFE) & *AI Fundamentals: Core Concepts & Principles* (HP AI Foundry / edX); certificates prepared | ✅ Done | — |
-| 6 | Wed 25 Nov | Credible impact claims and measurement | Impact section with two indicators | ✅ Done | sessions/06-impact-claims-and-measurement/ |
-| 7 | Fri 27 Nov | Business model and customer value | Business model page and positioning sentence | ⬜ Not started | — |
+| 6 | Wed 25 Nov | Credible impact claims and measurement | Impact section with two indicators, three-timestamp trial log, matched baseline endpoints | ✅ Done | `sessions/06-impact-claims-and-measurement/` |
+| 7 | Fri 27 Nov | Business model and customer value (Dr Amani Mohamed Ali; guest Paula Quintas) | Business Model Canvas (9 blocks), positioning sentence, three circled riskiest assumptions | ✅ Done | `sessions/07-business-model/` |
 | 8 | Wed 2 Dec | Pricing and minimum viable cash plan | Provisional price, unit economics and 12-month cash plan | ⬜ Not started | — |
 | 9 | Fri 4 Dec | Milestone-based funding strategy | Milestone-and-funding page with two funding routes | ⬜ Not started | — |
 | 10 | Wed 9 Dec | Regulatory and market entry screening | Market-entry screening page | ⬜ Not started | — |
@@ -268,11 +295,9 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | — | Tue 15 Dec | Final submission (no live session) | Workbook, pitch deck and 90-day action plan | ⬜ Not started | — |
 | — | Wed 16 Dec | **Demo Day** | Live pitch | ⬜ Not started | — |
 
-*Note: Session titles for sessions 1–5 reflect the actual delivered sessions. Detailed summaries and output files for session 1 will be added once session materials are provided.*
-
 ---
 
-## 9. Key Dates
+## 10. Key Dates
 
 | Item | Date |
 |---|---|
@@ -286,7 +311,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
 ---
 
-## 10. Contacts
+## 11. Contacts
 
 ### Programme
 
@@ -308,7 +333,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
 ---
 
-## 11. Repository Structure
+## 12. Repository Structure
 
 ```text
 .
@@ -328,14 +353,19 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 │   │   └── README.md
 │   ├── 04-riskiest-assumption/
 │   │   ├── README.md
+│   │   ├── Session_4_Riskiest_Assumption_and_MVP.pdf
 │   │   └── assumption-map.md
 │   ├── 05-AI Foundations for Climate Founders/
-│   │   ├── certificates_AhmadDeeb
+│   │   ├── certificates_AhmadDeeb.pdf
 │   │   └── Session_5_AI_Foundations.pdf
 │   ├── 06-impact-claims-and-measurement/
-│   │   ├──Prove Your Impact.pptx
-│   │   └── README.md
+│   │   ├── README.md
+│   │   └── Prove Your Impact.pptx
 │   ├── 07-business-model/
+│   │   ├── README.md
+│   │   ├── Business Models for Entrepreneurs-HP.pptx
+│   │   ├── Climate_Business_Case_HP.pptx
+│   │   └── PQ_27NOV_UNDP_CFT.pdf
 │   ├── 08-pricing-and-cash-plan/
 │   ├── 09-milestone-and-funding/
 │   ├── 10-market-entry-screening/
@@ -378,35 +408,40 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
     ├── test/
     ├── pubspec.yaml
     └── README.md
-
 ```
 
 ### Code folders
 
 | Folder | Purpose |
-| --- | --- |
-| `firmware/` | ESP32 node firmware — sensor reading, on-device YOLO inference, ESP-MESH networking, power management
-
- |
-| `server/` | Backend API — ingests node data via gateway, stores readings and detections, serves the dashboard and mobile app
-
- |
-| `mobile/` | Field-facing app — real-time alerts, sensor readings, detection logs
-
- |
+|---|---|
+| `firmware/` | ESP32 node firmware — sensor reading, on-device YOLO inference, ESP-MESH networking, power management |
+| `server/` | Backend API — ingests node data via gateway, stores readings and detections, serves the dashboard and mobile app |
+| `mobile/` | Field-facing app — real-time alerts, sensor readings, detection logs |
 
 ---
 
-## 12. Progress Log
+## 13. Progress Log
 
 | Date | Update |
-| --- | --- |
-| 04-Nov-2026 | Selected for the programme; received Participant Guide|
-| 04-Nov-2026 | Chose climate problem, customer segment and geography|
-| 04-Nov-2026 | Prepared 60-second introduction (Qatra — irrigation focus)|
-| 11-Nov-2026 | ✅ **Session 2 complete.** Homework submitted: defined wildfire late-detection as the climate problem; primary customer named (forest protection agencies — Ministry of Emergency and Disaster Management, GORS/FIRMO, civil defence); category selected as **Climate data and early warning** (related: adaptation and resilience); first test defined as a controlled two-node smoke test at ~400 m NLOS, measuring detection, latency and mesh relay (tests A5, A7). Produced `value-proposition.md` (v1 — narrowed from multi-use platform to wildfire early detection) and `interview-guide.md` (Mom Test discovery guide targeting 3–5 interviews). Evidence documented: 12,000 ha forest lost in 2025 (2.0 Mt CO₂), 2,367 fire incidents Q1 2026, 40% tree-cover loss 2001–2025, UNDP Syria early-detection tender (Nov 2025).|
-| 11-Nov-2026 | **Value proposition narrowed to v1:** from broad multi-use environmental monitoring (v0) to **one lead problem — wildfire early detection** — with one named primary customer. Multi-use cases (wildlife, herd, soil, weather) retained as expansion, not as the pitch. Rationale: Session 1 requires a singular problem-and-customer page; the evidence points to one urgent, funded, institutionally-owned problem.|
-| 13-Nov-2026 | ✅ **Session 3 complete.** Trainers: Dr Amani Mohamed Ali (climate problem and first customer) and Prof. Afonso Zinga (riskiest assumption and MVP test design). Homework submitted: one-page RAT plan naming wildfire late-detection as the climate problem, forest protection agencies as first customer, and **A1 (ESP32-CAM + YOLO smoke detection at ≥ 80% recall / ≤ 20% false positives at 50–100 m daylight)** as the riskiest assumption. Test designed as a bench/field smoke test with pre-set thresholds (Proceed / Revise / Stop), 3-week cap, $250 cap, 30 trials, independent observer. Assumptions ranked by Impact × (6 – Evidence): A1 scored 25 (riskiest), A2 and A3 scored 20 each. Produced `sessions/03-mvp-test-plan/README.md`.|
-| 18-Nov-2026 | ✅ **Session 4 complete.** Trainer: Prof. Afonso Zinga. Ranked three assumptions across Technical, Demand, and Viability using Impact × (6 – Evidence): **A1 Technical (25)**, **A2 Demand (20)**, and **A3 Viability (16)**. Defined the A1 (ESP32-CAM + YOLOv8n smoke detection) test with recall, false-positive, and latency metrics, pre-set Proceed/Revise/Stop thresholds, 3-week / $250 / 30-trial caps, and next-step decision rules. Produced `sessions/04-riskiest-assumption/README.md` and `sessions/04-riskiest-assumption/assumption-map.md`.|
-| 20-Nov-2026 | ✅ **Session 5 complete.** Lead Trainer: Mohammed Abdelaziz (*AI Foundations for Climate Founders*). Covered AI fundamentals, chat assistants, AI tool comparisons, prompt iteration for climate-business cases, and verification/permission checks. Completed both homework courses — *AI for Business Professionals* (HP LIFE) and *AI Fundamentals: Core Concepts & Principles* (HP AI Foundry / edX) — with certificates prepared for submission.|
-| 25-Nov-2026 | ✅ Session 6 complete. Trainer: Dr Amani Mohamed Ali. Completed the Prove Your Impact framework. Defined two impact indicators: Detection-to-Alert Time (minutes) and Hectares of Forest Burned per Event (hectares). Established baselines using historical data (GFW for 2025 forest loss) and planned future data collection via automated dashboard logs and Ministry interviews. Drafted the climate impact claim (labelled as Expected) using the required structure. Identified and designed tests for the two riskiest assumptions in the Theory of Change: Technical Reliability (A1) and Institutional Trust. Revisited the 2030 postcard. Produced sessions/`06-impact-claims-and-measurement/README.md`.|
+|---|---|
+| 04-Nov-2026 | Selected for the programme; received Participant Guide |
+| 04-Nov-2026 | Chose climate problem, customer segment and geography |
+| 04-Nov-2026 | Prepared 60-second introduction (Qatra — irrigation focus) |
+| 11-Nov-2026 | ✅ **Session 2 complete.** Wildfire late-detection defined as the climate problem; primary customer named (forest protection agencies — Ministry of Emergency and Disaster Management, GORS/FIRMO, civil defence); category **Climate data and early warning**; first test a two-node smoke test at ~400 m NLOS. Produced `value-proposition.md` and `interview-guide.md`. |
+| 11-Nov-2026 | **Value proposition narrowed to v1** — one lead problem (wildfire early detection), one named primary customer; multi-use retained as expansion. |
+| 13-Nov-2026 | ✅ **Session 3 complete.** Trainers: Dr Amani Mohamed Ali and Prof. Afonso Zinga. One-page RAT plan; A1 (ESP32-CAM + YOLO smoke detection ≥ 80% recall / ≤ 20% false positives at 50–100 m daylight) as riskiest assumption; Proceed/Revise/Stop thresholds; 3-week, $250, 30-trial caps. |
+| 18-Nov-2026 | ✅ **Session 4 complete.** Trainer: Prof. Afonso Zinga. Ranked assumptions with harmonised labels — **A1 Technical (25), A2 Mesh relay (20), A3 Dispatcher (20), A4 Viability (16)**; predefined 30-trial mix with fog/dust/haze negatives; precedence rule for mixed results; three-timestamp scheme (T_event, T_detect, T_deliver, T_decide). Produced `sessions/04-riskiest-assumption/README.md` and `assumption-map.md`. |
+| 20-Nov-2026 | ✅ **Session 5 complete.** Lead Trainer: Mohammed Abdelaziz. Completed *AI for Business Professionals* (HP LIFE) and *AI Fundamentals: Core Concepts & Principles* (HP AI Foundry / edX) with certificates prepared. |
+| 25-Nov-2026 | ✅ **Session 6 complete.** Trainer: Dr Amani Mohamed Ali. Two impact indicators (Detection-to-Alert Time in minutes; Hectares Burned per Event); three-timestamp trial log (T_obs → T_detect → T_receipt); matched baseline endpoints; ranger estimates separated from timestamped records; climate claim labelled **Expected**. Produced `sessions/06-impact-claims-and-measurement/README.md`. |
+| 27-Nov-2026 | ✅ **Session 7 complete.** Trainers: Dr Amani Mohamed Ali (Business model and customer value), guest speaker **Paula Quintas** (*What we plan, what we do, and how we adapt along the way: climate innovation cases from Brazil*). Completed HP LIFE *Business Models for Entrepreneurs*. Produced the **Business Model Canvas** (9 blocks, filled in the HP LIFE order 1→9), a **positioning sentence**, and **three circled riskiest assumptions** (A1 Technical, A3 Demand, A4 Viability). Revenue model set as hardware sale + annual monitoring subscription + donor-funded deployments; cost structure driven by node BOM, assembly, deployment, model development and support. These feed directly into Session 8 (pricing and 12-month cash plan). Produced `sessions/07-business-model/README.md`, `business-model-canvas.md` and `positioning-sentence.md`. |
+| 28-Nov-2026 | **README v1.7** — Session 7 marked complete, Canvas and positioning sentence added, tracker/repository structure updated, version number and date added. |
+
+---
+
+## 14. Change Log
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0–1.5 | Nov 2026 | Initial repository, venture pivot, Sessions 1–6 outputs |
+| 1.6 | 25-Nov-2026 | Session 6 v1.1: three timestamps, matched baseline endpoints, separate estimates |
+| 1.7 | 28/11/2026 | Session 7 complete: Business Model Canvas section, positioning sentence, three circled assumptions, Session 7 tracker row, repository folders for session 07, progress log entry, version number and change log |
