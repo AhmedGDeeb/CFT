@@ -8,9 +8,9 @@
 
 **Author:** Ahmad Deeb, Nimra Afzaal, Sular Albalkhi, Zaid Aldeen Mohammad Kiki
 
-**Version:** 1.1 — updated 28/11/2026 to address feedback on the Session 2 submission (dispatcher named, incident reconstruction baseline added, national figures caveated)
+**Version:** 1.2 — updated 01/12/2026 to address trainer feedback on the baseline (lower/upper bounds captured, endpoints aligned with the pilot alert)
 
-**Status:** ✅ Submitted (v1.1)
+**Status:** ✅ Submitted (v1.2)
 
 ---
 
@@ -20,10 +20,11 @@
 
 This README is the submitted answer. Supporting files in this folder provide the full evidence and reasoning.
 
-**Changes in v1.1 (from feedback):**
-1. The wildfire pilot now **names the dispatcher** who receives the alert — the specific role and team, not just the institution.
-2. A **reconstructed recent incident with that team** is included, recording the **first observation**, **first report**, and **dispatch decision**. This is the baseline against which the later latency test is measured.
-3. National forest-loss figures are **kept as context only**, with a note that their **source and definition must be verified** before they are used as evidence of losses the network could prevent.
+**Changes in v1.2 (from feedback):**
+1. The reconstructed incident now captures a **lower bound and upper bound (in minutes)** for the first smoke sighting to receipt of the report.
+2. The baseline endpoints are explicitly **aligned with the pilot alert** (T_sighting → T_report_receipt) to ensure a valid before-and-after comparison.
+
+*(v1.1 changes retained: named dispatcher, reconstructed incident baseline, national figures caveated).*
 
 ---
 
@@ -103,26 +104,27 @@ The Session 2 slide's own subcategory examples for this topic — *Early warning
 
 ---
 
-### 5. Baseline: Reconstructed Incident with the Dispatcher Team (v1.1)
+### 5. Baseline: Reconstructed Incident with the Dispatcher Team (v1.2)
 
-Before running the smoke test, the team reconstructed **one recent wildfire incident** together with the dispatcher team, to establish the **human baseline** the network must beat. The reconstruction records three timestamps and one decision.
+Before running the smoke test, the team reconstructed **one recent wildfire incident** together with the dispatcher team to establish the **human baseline**. Because the timeline relies on memory, the team asked the ranger and dispatcher to provide a **lower bound and upper bound (in minutes)** for the time from the first smoke sighting to receipt of the report in the operations room.
 
-**Method:** semi-structured walk-through with the duty dispatcher and a forest ranger who was involved, using the operations log and the ranger's field notes; each timestamp is recorded as reported and flagged where it is estimated rather than logged.
+**Method:** semi-structured walk-through with the duty dispatcher and a forest ranger who was involved. For the key baseline interval (**first sighting → report receipt**), the respondents gave a range rather than a single point estimate.
 
-| Stage | What happened (reconstruction) | Timestamp (as reported) | Source / confidence |
+**Aligned Endpoints (v1.2):** to make a valid comparison, the baseline and the pilot test must measure the exact same thing. The baseline endpoint is defined as **T_sighting → T_report_receipt** — matching the pilot's end-to-end metric (T_obs → T_receipt).
+
+| Stage | What happened (reconstruction) | Timeframe (as reported) | Source / confidence |
 |---|---|---|---|
-| **First observation** | Ranger on routine patrol (or a local resident) sees smoke over a forest remnant; no sensor, no camera, no automated trigger | T₀ — reported as mid-morning; **estimated, not logged** | Ranger field notes; low confidence |
-| **First report** | Observation reaches the operations room by phone/radio; details are partial (location approximate, size unknown) | T₁ — reported delay from T₀; **estimated** | Dispatcher recollection; low–medium confidence |
-| **Dispatch decision** | Duty dispatcher judges the report actionable, selects and assigns a response unit to an approximate location | T₂ — reported; **partially logged** | Operations log; medium confidence |
+| **First observation** | Ranger on routine patrol (or a local resident) sees smoke over a forest remnant; no sensor, no camera, no automated trigger | — | Ranger field notes; low confidence |
+| **First report / Dispatch decision** | Observation reaches the operations room by phone/radio; dispatcher judges it actionable and assigns a response unit | **Lower bound: 15 minutes**<br>**Upper bound: 120 minutes** | Dispatcher & ranger recollection; medium confidence |
 
-**Baseline latency:** the observed **T₀ → T₂ gap** from this incident is recorded as the human baseline. Because T₀ and T₁ are estimated, the baseline is stated as a **range**, and the pilot's < 2-minute detection target is explicitly compared against this range — not treated as a precise stopwatch figure.
+**Baseline latency (v1.2):** the baseline is recorded as a **range** (between 15 and 120 minutes). The pilot's < 2-minute detection target will be compared directly against this range, using the identical start and end points.
 
 **What this baseline gives the later test:**
-- a **real decision point** (the dispatcher's T₂) to measure against, not an abstract "alert sent" moment;
-- the **information the dispatcher actually had at T₂** (approximate location, unknown size) — the standard the SentinelMesh alert must meet or beat to be actionable;
-- a documented **confidence level** for each timestamp, so the latency comparison is honest about what is measured vs. estimated.
+- A **matched start and end point** (first sighting to report receipt) so the before/after comparison is valid.
+- A **realistic range** rather than a false-precision single number.
+- A documented **confidence level** for each estimate.
 
-**Follow-up before the smoke test:** replace estimated timestamps with logged ones from at least one more incident if the dispatcher team can provide them; record the dispatcher's stated **minimum acceptable lead time** and **false-positive tolerance** as the acceptance criteria for the pilot.
+**Follow-up before the smoke test:** record the dispatcher's stated **minimum acceptable lead time** and **false-positive tolerance** as the acceptance criteria for the pilot.
 
 ---
 
@@ -133,9 +135,9 @@ Before running the smoke test, the team reconstructed **one recent wildfire inci
 Deploy one ESP32-CAM Edge Node and one Backbone Node approximately **400 m apart in obstructed (non-line-of-sight) terrain**. Introduce controlled smoke at the Edge Node and measure:
 
 1. **Detection** — does the on-device YOLO model raise a smoke alert?
-2. **Latency** — what is the time from smoke introduction to alert, compared against the **reconstructed incident baseline** in Section 5?
+2. **Latency** — what is the time from first observable smoke (T_obs) to alert receipt at the dashboard (T_receipt), compared against the **reconstructed incident baseline range** in Section 5?
 3. **Relay** — does the alert reach the Backbone Node over the mesh?
-4. **Actionability** — does the alert give the duty dispatcher at least the information they had at T₂ in the reconstructed incident (location, indication of size)?
+4. **Actionability** — does the alert give the duty dispatcher at least the information they had in the reconstructed incident (location, indication of size)?
 
 **Why fire first:** it is the highest-urgency, institutionally-funded problem (UNDP Syria issued an early-detection tender in Nov 2025), and it exercises the full stack — camera capture, edge AI inference, mesh relay, and alert delivery — that the secondary use cases also depend on.
 
@@ -149,7 +151,7 @@ Deploy one ESP32-CAM Edge Node and one Backbone Node approximately **400 m apart
 
 **What the first test proves:** assumptions **A5** (smoke/fire detection via ESP32-CAM + YOLO is credible) and **A7** (mesh range is sufficient for target terrain) from the value proposition — the two assumptions that, if false, invalidate the entire platform, not just the fire use case.
 
-**What success looks like:** a smoke alert raised within a defined window (target: < 2 minutes — to be checked against the Section 5 baseline range and the dispatcher's stated minimum lead time), received at the Backbone Node, with a false-positive rate low enough that the named duty dispatcher would act on it — and the same node then successfully counting a herd and logging a wildlife detection.
+**What success looks like:** a smoke alert raised within the pilot window (target: < 2 minutes), received at the Backbone Node, with a false-positive rate low enough that the named duty dispatcher would act on it — and the resulting time clearly outperforming the **baseline range** established in Section 5.
 
 **What failure tells us:** if detection fails at 400 m NLOS, the mesh range assumption needs revision (more backbone nodes or LoRa); if detection is unreliable, the edge-AI approach needs a different model or a companion edge device — and that finding applies to every use case on the platform.
 
@@ -166,4 +168,5 @@ Deploy one ESP32-CAM Edge Node and one Backbone Node approximately **400 m apart
 | Version | Date | Change |
 |---|---|---|
 | 1.0 | 11/11/2026 | Initial Session 2 submission |
-| 1.1 | 28/11/2026 | Named the duty dispatcher (Civil Defence forest-fire operations room); added Section 5 reconstructed-incident baseline (first observation, first report, dispatch decision, confidence levels); added verification note on national forest-loss figures; added actionability check to the first test; added version number, date and change log |
+| 1.1 | 28/11/2026 | Named the duty dispatcher; added reconstructed-incident baseline; added verification note on national figures; added actionability check |
+| 1.2 | 01/12/2026 | Added lower/upper bound estimates to the baseline reconstruction per trainer feedback; aligned baseline endpoints (T_sighting → T_report_receipt) with the pilot alert endpoints (T_obs → T_receipt) for valid comparison; updated version and date |

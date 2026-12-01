@@ -28,14 +28,15 @@ Over seven weeks, participants take a climate idea or early venture from a clear
 
 ### Who is supporting it
 
-| Role | Name / Organisation |
-|---|---|
-| Programme owner | UNDP ICPSD (Istanbul International Center for Private Sector in Development) |
-| Programme coordination | Halit Duran, PhD — Entrepreneurship Research and Partnerships Analyst, UNDP ICPSD |
-| Lead Trainer | Mohammed Abdelaziz |
-| Trainer | Afonso Zinga |
-| Guest contributors | Climate and investment specialists (masterclasses from Week 2); jury of mentors, incubator managers and climate specialists at Demo Day |
-| Optional learning partner | HP LIFE (free self-paced courses, own certificates) |
+| Role | Name / Organisation | Background |
+|---|---|---|
+| Programme owner | UNDP ICPSD (Istanbul International Center for Private Sector in Development) | United Nations Development Programme centre focused on private-sector development, based in Istanbul |
+| Programme coordination | Halit Duran, PhD — Entrepreneurship Research and Partnerships Analyst, UNDP ICPSD | Researcher and partnerships analyst coordinating the Climate Founders Track |
+| Lead Trainer | **Mohammed Abdelaziz** | Lead Trainer, Program Designer and Organiser. International expert in technology, entrepreneurship education and climate action. An HP LIFE Master Trainer; at HST Systemtechnik connects smart water systems and water efficiency with climate resilience. Also a BMW Foundation Network Connector and a UNDP subject matter expert in entrepreneurship education. |
+| Trainer | **Prof. Afonso Zinga** | Assistant Professor at Universidade Agostinho Neto (Trainer for the riskiest-assumption and MVP test design sessions) |
+| Trainer | **Dr Amani Mohamed Ali** | Master Trainer and Management Consultant (Trainer for climate problem, first customer, and business model sessions) |
+| Guest contributors | Climate and investment specialists (masterclasses from Week 2); jury of mentors, incubator managers and climate specialists at Demo Day | Practitioners and investors who deliver masterclasses and sit on the Demo Day jury (e.g., Paula Quintas) |
+| Optional learning partner | HP LIFE (free self-paced courses, own certificates) | Free online business and entrepreneurship learning platform by HP |
 
 ### Programme format
 
