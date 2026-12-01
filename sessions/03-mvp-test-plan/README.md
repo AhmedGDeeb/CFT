@@ -40,7 +40,7 @@ Score = Impact × (6 – Evidence), per the Session 3 method.
 
 ## 3. The Test — A1 (Riskiest)
 
-**Hypothesis:** An ESP32-CAM with a YOLOv8n model, mounted at 2 m height, detects controlled smoke at 50–100 m in daylight with ≥ 80% recall and ≤ 20% false positives across a predefined 30-trial mix.
+**Hypothesis:** An ESP32-CAM with a YOLOv26n model, mounted at 2 m height, detects controlled smoke at 50–100 m in daylight with ≥ 80% recall and ≤ 20% false positives across a predefined 30-trial mix.
 
 **Metrics — three separate measures, never collapsed into one:**
 - (a) **Recall per smoke event** — share of smoke *events* (not frames) that produced at least one correct alert, reported per distance band.
@@ -83,7 +83,7 @@ Trials are fixed in advance and split by distance, with positives and negatives 
 
 **Dependencies:**
 - One working ESP32-CAM + Backbone node pair (firmware from `firmware/esp32-node/`)
-- A YOLOv8n model fine-tuned or validated on smoke imagery (public smoke datasets + local capture)
+- A YOLOv26n model fine-tuned or validated on smoke imagery (public smoke datasets + local capture)
 - A safe outdoor test site with permission (university yard, farm, or open land)
 - No live fire — controlled smoke source only (smoke pellets or a contained cold-smoke generator)
 

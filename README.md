@@ -81,7 +81,7 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 
 **1. Data collection.** Edge nodes are deployed in forests, farms or remote areas. Each is equipped with an ESP32-CAM for image capture, a DHT22 temperature/humidity sensor, a soil moisture sensor, and a solar irradiance sensor. Data is collected at regular intervals (e.g. every 5 minutes); images are captured periodically (e.g. every 30 minutes) or triggered by motion or anomaly detection.
 
-**2. Edge AI processing.** Lightweight YOLO models (e.g. YOLOv8n or TinyYOLO) run directly on the ESP32 or a companion edge device. The model performs wildfire detection (smoke or fire in captured images), wildlife monitoring (detection and classification) and herd counting. Only metadata (detection results, sensor readings) and thumbnail images are transmitted, reducing bandwidth and power consumption.
+**2. Edge AI processing.** Lightweight YOLO models (e.g. YOLOv26n or TinyYOLO) run directly on the ESP32 or a companion edge device. The model performs wildfire detection (smoke or fire in captured images), wildlife monitoring (detection and classification) and herd counting. Only metadata (detection results, sensor readings) and thumbnail images are transmitted, reducing bandwidth and power consumption.
 
 **3. Mesh networking.** Nodes communicate using ESP-MESH or LoRa mesh protocols. Each node can act as a repeater, forwarding data from other nodes. The mesh is self-healing: if a node fails, data automatically routes through alternative paths. The network is independent of cellular or Wi-Fi infrastructure, making it suitable for remote areas.
 
@@ -123,7 +123,7 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 |---|---|
 | Microcontroller | ESP32 / ESP32-CAM |
 | Mesh protocol | ESP-MESH (or LoRa mesh for longer range) |
-| AI framework | TensorFlow Lite for Microcontrollers (YOLOv8n / TinyYOLO) |
+| AI framework | TensorFlow Lite for Microcontrollers (YOLOv26n / TinyYOLO) |
 | Sensors | DHT22, soil moisture, LDR, MQ-2 (smoke) |
 | Power | Solar panel (5–10 W), LiFePO4 battery, charge controller |
 | Dashboard | Web app (Flask/Django) or Power BI |

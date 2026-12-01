@@ -34,7 +34,7 @@ $$\text{Risk Score} = \text{Impact} \times (6 - \text{Evidence})$$
 
 | ID | Assumption | Impact | Evidence | Score | Smallest Test / Validation Method |
 |---|---|---|---|---|---|
-| **T1** | An ESP32-CAM running a YOLOv8n model detects controlled smoke at 50–100 m in daylight with **≥ 80% recall** and **≤ 20% false positives**[cite: 3]. | 5 | 1 | **25** | 30-trial controlled smoke bench/field test (2 m mount, no open flame)[cite: 3] |
+| **T1** | An ESP32-CAM running a YOLOv26n model detects controlled smoke at 50–100 m in daylight with **≥ 80% recall** and **≤ 20% false positives**[cite: 3]. | 5 | 1 | **25** | 30-trial controlled smoke bench/field test (2 m mount, no open flame)[cite: 3] |
 | **T2** | A mesh link carries alerts reliably across target remote/obstructed terrain (e.g., ~400 m NLOS or multi-hop relay) with acceptable latency and packet loss[cite: 2, 3]. | 5 | 2 | **20** | Two-node field range & relay test with antenna modules |
 | **T3** | Solar panel + battery + deep-sleep/edge-AI duty cycling sustains continuous off-grid operation without grid power or cellular coverage[cite: 1, 2]. | 4 | 2 | **16** | Off-grid power draw & duty-cycle bench test with solar/battery pack |
 | **T4** | Secondary edge-AI/sensor tasks (herd counting, wildlife detection, DHT22/soil/MQ-2 readings) run reliably on the node stack[cite: 1, 2, 3]. | 3 | 2 | **12** | Controlled image-set & 24-hour sensor reference comparison[cite: 2] |
@@ -59,6 +59,6 @@ $$\text{Risk Score} = \text{Impact} \times (6 - \text{Evidence})$$
 
 ## 3. Priority Order & Testing Sequence
 
-1. **Immediate Priority — T1 (Score 25):** Run the 30-trial controlled smoke test on ESP32-CAM + YOLOv8n within the 3-week / ≤ $250 caps[cite: 3].
+1. **Immediate Priority — T1 (Score 25):** Run the 30-trial controlled smoke test on ESP32-CAM + YOLOv26n within the 3-week / ≤ $250 caps[cite: 3].
 2. **Next Priority — D1 & T2 (Score 20 each):** Pair ranger/dispatcher workflow simulation (D1) with mesh range/relay testing (T2), while advancing procurement/permission checks (V1, P1 — Score 16) in parallel[cite: 1, 2, 3].
 3. **Expansion / Secondary — D3 & T4 (Score 12 each):** Validate herd counting, wildlife logging, and soil/weather sensing only after the core wildfire detection and alert loop proves credible[cite: 1, 2].

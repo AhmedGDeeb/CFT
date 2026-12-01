@@ -40,7 +40,7 @@ Formula: **Score = Impact × (6 – Evidence)** (Impact 1–5; Evidence 1–5 ba
 
 | Rank | Assumption | Type | Impact | Evidence | Score | Smallest Useful Test |
 | --- | --- | --- | --- | --- | --- | --- |
-| **A1** | An ESP32-CAM running a YOLOv8n model detects controlled smoke at 50–100 m in daylight with **≥ 80% recall** and **≤ 20% false positives**. | Technical | 5 | 1 | **25** | Controlled smoke bench/field test (predefined 30-trial mix) |
+| **A1** | An ESP32-CAM running a YOLOv26n model detects controlled smoke at 50–100 m in daylight with **≥ 80% recall** and **≤ 20% false positives**. | Technical | 5 | 1 | **25** | Controlled smoke bench/field test (predefined 30-trial mix) |
 | **A2** | A two-node mesh link carries the alert **≥ 400 m in obstructed (NLOS) terrain** with **< 5 s latency** and **< 5% packet loss**. | Technical | 5 | 2 | **20** | Two-node field range test (separate test) |
 | **A3** | A forest ranger or agency dispatcher will act on an automated SentinelMesh alert **without independent verification**. | Demand | 5 | 2 | **20** | Structured interview + alert workflow simulation (separate test) |
 
@@ -68,7 +68,7 @@ Session 3 and the evidence log use the labels below. This file adopts them so th
 
 ## 3. Smallest Useful Test (Testing Top Assumption: A1)
 
-* **Hypothesis:** An ESP32-CAM running a YOLOv8n model, mounted at **2 m height**, detects controlled smoke at **50–100 m** in daylight with **≥ 80% recall**, **≤ 20% false positives**, and a false-alert rate within the duty dispatcher's shift-workload limit across a predefined 30-trial mix.
+* **Hypothesis:** An ESP32-CAM running a YOLOv26n model, mounted at **2 m height**, detects controlled smoke at **50–100 m** in daylight with **≥ 80% recall**, **≤ 20% false positives**, and a false-alert rate within the duty dispatcher's shift-workload limit across a predefined 30-trial mix.
 * **What We Will Measure (four separate metrics, never collapsed into one):**
 1. **Recall per smoke event** — share of smoke *events* (not frames) that produced at least one correct alert, reported per distance band.
 2. **False alerts per monitoring hour** — count of false alerts divided by total negative monitoring time, reported overall and by negative category (clear, fog, dust, haze).
@@ -130,7 +130,7 @@ Mixed results are decided by the rules below, **in this order of precedence**, s
 * **Pre-Test Step (Mandatory):** Confirm the exact shift length ($Z$) and manageable false-alert count ($Y$) with the Civil Defence duty dispatcher and update Section 3.2 if different from the provisional 8-hour / 2-alert baseline.
 * **Caps:** Maximum **3 weeks**, ≤ $250$ budget, and **≤ 30 planned trials** (+ 3 logged spare re-runs).
 * **Owner & Observer:** **Ahmad Deeb** (build, execute, log); independent team observer (**Nimra Afzaal**, **Sular Albalkhi**, or **Zaid Aldeen Mohammad Kiki**).
-* **Dependencies & Permissions:** Safe outdoor daylight site with owner permission; controlled smoke source only (**no open flame / no live fire**); working ESP32-CAM node and fine-tuned YOLOv8n test setup. Results logged in `customer-evidence/evidence-log.md`.
+* **Dependencies & Permissions:** Safe outdoor daylight site with owner permission; controlled smoke source only (**no open flame / no live fire**); working ESP32-CAM node and fine-tuned YOLOv26n test setup. Results logged in `customer-evidence/evidence-log.md`.
 
 ---
 
