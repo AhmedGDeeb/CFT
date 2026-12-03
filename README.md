@@ -12,7 +12,7 @@ Personal documentation repository for my participation in the **Climate Founders
 
 **Programme dates:** Fri 6 Nov – Wed 16 Dec 2026.
 
-**Status:** 🔄 In progress — Sessions 2–7 complete, Business Model Canvas drafted, customer discovery underway.
+**Status:** 🔄 In progress — Sessions 1–8 complete, provisional pricing, unit economics, and 12-month cash plan drafted; preparing funding strategy for Session 9.
 
 ---
 
@@ -35,7 +35,7 @@ Over seven weeks, participants take a climate idea or early venture from a clear
 | Lead Trainer | **Mohammed Abdelaziz** | Lead Trainer, Program Designer and Organiser. International expert in technology, entrepreneurship education and climate action. An HP LIFE Master Trainer; at HST Systemtechnik connects smart water systems and water efficiency with climate resilience. Also a BMW Foundation Network Connector and a UNDP subject matter expert in entrepreneurship education. |
 | Trainer | **Prof. Afonso Zinga** | Assistant Professor at Universidade Agostinho Neto (Trainer for the riskiest-assumption and MVP test design sessions) |
 | Trainer | **Dr Amani Mohamed Ali** | Master Trainer and Management Consultant (Trainer for climate problem, first customer, and business model sessions) |
-| Guest contributors | Climate and investment specialists (masterclasses from Week 2); jury of mentors, incubator managers and climate specialists at Demo Day | Practitioners and investors who deliver masterclasses and sit on the Demo Day jury (e.g., Paula Quintas) |
+| Guest contributors | Climate and investment specialists (masterclasses from Week 2); jury of mentors, incubator managers and climate specialists at Demo Day | Practitioners and investors who deliver masterclasses and sit on the Demo Day jury (e.g., Paula Quintas, Naim Keruwala, Hossam Emam) |
 | Optional learning partner | HP LIFE (free self-paced courses, own certificates) | Free online business and entrepreneurship learning platform by HP |
 
 ### Programme format
@@ -72,14 +72,14 @@ The system consists of two node types:
 
 | Node type | Role | Components |
 |---|---|---|
-| **Edge Node** | Data collection and AI processing | ESP32-CAM, environmental sensors (temperature, humidity, soil moisture, solar irradiance), solar panel, battery |
+| **Edge Node** | Data collection and AI processing | ESP32-CAM, environmental sensors (temperature, humidity, soil moisture, smoke/LDR), solar panel, battery |
 | **Backbone Node** | Mesh routing and data relay | ESP32, solar panel, battery, long-range antenna |
 
 Edge nodes capture images and sensor readings, run lightweight AI models locally, and transmit alerts and data through the mesh to a central dashboard. The mesh topology ensures that if one node fails or loses connection, data still reaches its destination through alternative paths.
 
 ### How it works
 
-**1. Data collection.** Edge nodes are deployed in forests, farms or remote areas. Each is equipped with an ESP32-CAM for image capture, a DHT22 temperature/humidity sensor, a soil moisture sensor, and a solar irradiance sensor. Data is collected at regular intervals (e.g. every 5 minutes); images are captured periodically (e.g. every 30 minutes) or triggered by motion or anomaly detection.
+**1. Data collection.** Edge nodes are deployed in forests, farms or remote areas. Each is equipped with an ESP32-CAM for image capture, a DHT22 temperature/humidity sensor, a soil moisture sensor, and a smoke/light sensor (LDR / MQ-2). Data is collected at regular intervals (e.g. every 5 minutes); images are captured periodically (e.g. every 30 minutes) or triggered by motion or anomaly detection.
 
 **2. Edge AI processing.** Lightweight YOLO models (e.g. YOLOv26n or TinyYOLO) run directly on the ESP32 or a companion edge device. The model performs wildfire detection (smoke or fire in captured images), wildlife monitoring (detection and classification) and herd counting. Only metadata (detection results, sensor readings) and thumbnail images are transmitted, reducing bandwidth and power consumption.
 
@@ -87,7 +87,7 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 
 **4. Data transmission and dashboard.** Data is relayed through the mesh to a Gateway Node connected to the internet via satellite or a local server. The gateway uploads to a cloud dashboard providing real-time sensor readings, fire and anomaly alerts, historical trends, and wildlife and herd tracking logs.
 
-**5. Power management.** Each node is powered by a solar panel and LiFePO4 battery with a charge controller. ESP32 deep sleep between readings, edge AI models optimised for efficiency, and a mesh protocol that minimises transmission power ensure continuous operation during outages or in off-grid locations.
+**5. Power management.** Each node is powered by a solar panel and 18650 Li-ion / LiFePO4 battery with a TP4056 charge controller. ESP32 deep sleep between readings, edge AI models optimised for efficiency, and a mesh protocol that minimises transmission power ensure continuous operation during outages or in off-grid locations.
 
 ### MVP use cases
 
@@ -113,7 +113,7 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 - **War-affected infrastructure:** Syria's communication and power networks are severely damaged; SentinelMesh provides an independent solution.
 - **Climate threats:** wildfires and droughts are increasing; early warning systems save lives and livelihoods.
 - **Agricultural support:** farmers need real-time data to make informed decisions.
-- **Low cost, high impact:** a single node costs roughly $50–$110, making it accessible for NGOs, researchers and communities.
+- **Low cost, high impact:** grounded in local Syrian component availability (~$15 for an ESP32-CAM), a single node sells for **$35–$50**, making it highly accessible for NGOs, municipalities, researchers, and communities.
 
 ---
 
@@ -125,7 +125,7 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 | Mesh protocol | ESP-MESH (or LoRa mesh for longer range) |
 | AI framework | TensorFlow Lite for Microcontrollers (YOLOv26n / TinyYOLO) |
 | Sensors | DHT22, soil moisture, LDR, MQ-2 (smoke) |
-| Power | Solar panel (5–10 W), LiFePO4 battery, charge controller |
+| Power | Solar panel (5 W), 18650 Li-ion / LiFePO4 battery, TP4056 charge controller |
 | Dashboard | Web app (Flask/Django) or Power BI |
 | Data storage | Local SQLite / Cloud (Firebase, AWS IoT) |
 
@@ -133,14 +133,14 @@ Edge nodes capture images and sensor readings, run lightweight AI models locally
 
 ## 4. Cost and Coverage
 
-### Approximate device costs
+### Local Syrian BOM & node pricing (grounded in Session 8)
 
-| Node type | Core components | Approximate cost (USD) |
-|---|---|---|
-| **Edge Node** (camera + sensors) | ESP32-CAM, DHT22, soil moisture sensor, LDR, solar panel (5 W), 18650 battery, TP4056 charger, weatherproof enclosure, antenna module | $80 – $110 |
-| **Backbone Node** (mesh router) | ESP32 module, solar panel (5 W), 18650 battery, TP4056 charger, weatherproof enclosure, antenna module | $50 – $70 |
+| Node type | Core components | Local COGS (USD) | Target Selling Price (USD) |
+|---|---|---|---|
+| **Edge Node** (camera + sensors) | ESP32-CAM (~$15), DHT22, soil moisture & smoke sensors, 5 W solar panel, 18650 battery, TP4056 charger, weatherproof enclosure, antenna | **$40.00** | **$50.00** (20% gross margin) |
+| **Backbone Node** (mesh router) | ESP32 module (~$9), 5 W solar panel, 18650 battery, TP4056 charger, weatherproof enclosure, antenna | **$28.00** | **$35.00** (20% gross margin) |
 
-*Cost basis: a comparable ESP32-CAM wildlife monitoring node with solar power, battery, sensors and enclosure typically costs $60–80; adding the extended-range antenna module brings the total to the ranges shown.*
+*Cost basis: anchored in local Syrian retail component pricing (~$15 for ESP32-CAM, ~$9 for standard ESP32), yielding $40 unit COGS for Edge Nodes and $28 unit COGS for Backbone Nodes, with gross margins improving toward 28–32% on 100+ unit batch orders.*
 
 ### Coverage range with antenna module
 
@@ -155,12 +155,12 @@ A single Edge Node with the antenna module can transmit approximately 1 km to a 
 
 | Specification | Value |
 |---|---|
-| Edge Node cost | $40 – $50 |
-| Backbone Node cost | $25 – $35 |
+| Edge Node COGS / Selling Price | $40.00 COGS / $50.00 CapEx price |
+| Backbone Node COGS / Selling Price | $28.00 COGS / $35.00 CapEx price |
 | Range (LOS, with antenna) | ~1.2 km |
 | Range (NLOS, with antenna) | ~400 m |
 | Power source | Solar panel + 18650 battery (off-grid) |
-| Sensors (Edge Node) | Camera, temperature, humidity, soil moisture, solar irradiance |
+| Sensors (Edge Node) | Camera, temperature, humidity, soil moisture, smoke/solar irradiance |
 | Modularity | New sensors can be added without redesign |
 
 ### Key features and benefits
@@ -172,7 +172,7 @@ A single Edge Node with the antenna module can transmit approximately 1 km to a 
 | Edge AI | YOLO models run locally on nodes | Low latency, reduced bandwidth, privacy |
 | Self-healing mesh | Data routes around failed nodes | High reliability and resilience |
 | Multi-use case | Fire detection, wildlife tracking, herd counting, weather monitoring | Cost-effective for multiple stakeholders |
-| Low cost | ESP32 is affordable (~$10 per node) | Scalable for large deployments |
+| Low cost | Grounded in local ESP32 components ($40 Edge / $28 Backbone COGS) | Accessible for NGOs, municipalities, and large deployments |
 
 ---
 
@@ -186,27 +186,61 @@ Drafted from the HP LIFE *Business Models for Entrepreneurs* session and the Cli
 | **2 · Value Propositions** | **For the duty dispatcher:** an alert from first smoke that arrives faster than a citizen call or a patrol sighting, with a location and an image. **For agencies:** a monitoring network that works where cellular and grid power do not. **For farmers/researchers:** the same nodes also log herds, wildlife, soil and weather — one deployment, multiple monitoring needs. |
 | **3 · Channels** | Direct engagement with agencies (tenders, pilots), the UNDP/ICPSD network, university partnerships for field validation, and an on-site deployment team for installation and training. |
 | **4 · Customer Relationships** | Pilot partnership with a named dispatcher team; training and workflow integration; a support/maintenance contract; co-development of alert formats with the operations room. |
-| **5 · Revenue Streams** | (a) Hardware sale per node pair (Edge + Backbone); (b) an annual **monitoring-as-a-service subscription** covering maintenance, data hosting and model updates; (c) optional grant/donor-funded deployments for NGOs. |
+| **5 · Revenue Streams** | (a) Hardware & turnkey cluster sale (CapEx); (b) an annual **Monitoring-as-a-Service (MaaS) subscription** (OpEx) covering maintenance, data hosting and model updates; (c) donor/NGO-funded multi-cluster pilots and secondary agricultural/co-op SaaS tiers. |
 | **6 · Key Resources** | The ESP32-CAM/solar node design and firmware; the YOLO smoke model; the mesh + dashboard stack; the deployment and field-support team. |
 | **7 · Key Activities** | Hardware assembly and QA; model training and validation; deployment and site survey; mesh operations and maintenance; alert workflow integration with the dispatcher. |
 | **8 · Key Partners** | Component suppliers (ESP32, solar, batteries); a local university or research partner for field validation; UNDP/ICPSD and climate donors; Civil Defence as the operational partner. |
-| **9 · Cost Structure** | Node bill of materials ($80–$110 Edge, $50–$70 Backbone); assembly and QA labour; field deployment and transport; model development and compute; cloud hosting; support and maintenance. |
+| **9 · Cost Structure** | Node bill of materials ($40 Edge COGS, $28 Backbone COGS); assembly and QA labour; gateway hardware, field survey, deployment and transport; model development and cloud hosting; support and warranty spares. |
 
 **Three riskiest assumptions on the canvas (circled):**
 
 1. **A1 — Technical:** the edge camera + YOLO detects smoke at ≥ 80% recall and ≤ 20% false positives at 50–100 m daylight (Session 3/4 test).
 2. **A3 — Demand:** the duty dispatcher acts on the alert without independent verification (Session 4/6 test).
-3. **A4 — Viability:** the agency's procurement budget covers the per-node cost and the annual subscription (Session 4 v1.1 label; priced in Session 8).
+3. **A4 — Viability:** the agency's procurement budget covers the per-node/cluster CapEx cost and the annual OpEx subscription (priced in Session 8; pending procurement check).
 
 **Positioning sentence (Session 7 output):**
 
 > *SentinelMesh sells forest-protection agencies a solar-powered mesh that turns the first minutes of a fire into a located, image-backed alert on the duty dispatcher's dashboard — and, on the same hardware, gives farmers and researchers field data where no other monitoring reaches.*
 
-**How this connects to Session 8 (pricing and cash plan):** the subscription line in Revenue Streams and the per-node cost in Cost Structure are the two numbers Session 8 will turn into a provisional price, unit economics and a 12-month cash plan. The three circled assumptions are the ones the pricing model must survive — A1 and A3 are already scheduled for test, and A4 becomes the procurement review.
+---
+
+## 6. Pricing, Unit Economics & 12-Month Cash Plan (Session 8 output)
+
+Developed in Session 8 (*Urban Climate Resilience and Energy Pilots* with guest speakers **Naim Keruwala**, Regional Director for South & West Asia at C40 Cities, and **Hossam Emam**). To align with how municipal emergency rooms and public agencies approve climate pilots, pricing splits one-time hardware/installation (**CapEx**) from recurring annual monitoring (**OpEx**) and offers a low-friction entry pilot. Full calculations are documented in `sessions/08-pricing-and-cash-plan/README.md`.
+
+### Provisional Pricing Tiers (USD)
+
+| Offer / Tier | Target Buyer | Proposed Price (USD) | Budget Line | Scope |
+|---|---|---|---|---|
+| **Edge Node** | Agencies, NGOs, researchers, farms | **$50 / unit** | **CapEx** | Solar ESP32-CAM node + sensors ($40 local COGS; 20% margin) |
+| **Backbone Node** | Agencies, NGOs, multi-hop relays | **$35 / unit** | **CapEx** | Solar ESP32 mesh repeater ($28 local COGS; 20% margin) |
+| **Starter Pilot Kit (4 Nodes)** | Municipal emergency rooms, NGOs, universities | **$450 / kit** | **CapEx** | 3 Edge + 1 Backbone Node, gateway setup, installation & 3-month trial |
+| **Standard Regional Cluster (25 Nodes)** | Civil Defence, GORS/FIRMO, forestry units | **$4,800 / cluster** *(range: $4,000–$6,500)* | **CapEx** | 20 Edge + 5 Backbone Nodes ($1,175 hardware value), survey, deployment & training |
+| **Donor / NGO Multi-Cluster Grant** | UN agencies (UNDP, OCHA), IFRC, climate funds | **$15,000 – $25,000** *(base: **$18,000**)* | **Grant CapEx** | 3 regional clusters (75 nodes), 12-month field validation & agency handover |
+| **Monitoring-as-a-Service (MaaS)** | Agencies & municipalities (post-install) | **$600 – $1,200 / yr** *(base: **$900 / yr**)* | **OpEx** | 24/7 mesh telemetry, alert dashboard, YOLOv26n model updates & support |
+| **Agri / Co-op Tiered SaaS (Secondary)** | Agricultural cooperatives & orchards | **$10 – $25 / mo** or **$80 – $200 / season** | **OpEx** | Soil moisture, micro-weather, herd counting & perimeter smoke alerts |
+
+### Profit Margin & Unit-Economics Summary (Provisional)
+
+* **Individual Hardware (CapEx):** **20.0%** gross margin ($10.00 gross profit on $50.00 Edge Node; $7.00 gross profit on $35.00 Backbone Node)
+* **25-Node Turnkey Cluster (CapEx):** **33.3%** contribution margin ($1,600 contribution margin on $4,800 base price after $3,200 direct hardware, gateway, field deployment, onboarding, and spare-reserve costs)
+* **Annual MaaS Subscription (OpEx):** **40.0%** gross margin ($360/yr gross profit on $900/yr base subscription after $540/yr hosting, AI retraining, and pre-season support)
+* **Blended Year-1 Cluster (CapEx + Year-1 MaaS):** **34.4%** blended gross margin ($1,960 total gross profit on $5,700 blended revenue)
+* **3-Year LTV : CAC:** **3.8 : 1** ($2,478 3-year LTV at 80% MaaS retention vs. ~$650 direct B2G/NGO CAC, with immediate CapEx payback on cluster delivery)
+
+### 12-Month Minimum Viable Cash Plan Summary (Jan–Dec 2027, Grant/Pilot-Led Base Case)
+
+| Metric | Value (USD) | Notes |
+|---|---|---|
+| **Opening Cash (Jan 2027)** | **$1,500** | Founder bootstrapped reserve covering Session 3/4 RAT smoke-test caps ($250–$450) |
+| **Total 12-Month Inflows** | **$32,700** | 2 Starter Pilot Kits ($900), 1 Donor Multi-Cluster Grant ($18,000 in M4/M7), 2 Q4 Agency Clusters ($9,600), 4 MaaS subscriptions ($3,600), 2 Agri pilots ($600) |
+| **Total 12-Month Outflows** | **$25,250** | Hardware BOM ($6,850), field deployment & travel ($6,600), lean team stipends from M4 ($8,100), cloud/GPU ($1,050), spares/contingency ($2,650) |
+| **Net 12-Month Cash Flow** | **+$7,450** | Lowest cash trough: **$800** at end of M3 prior to M4 grant tranche; 4+ months pre-grant runway |
+| **Closing Cash (Dec 2027)** | **$11,650** | Stage-gated spend tied to A1–A3 validation passes and signed grant/PO triggers |
 
 ---
 
-## 6. What I Expect to End With
+## 7. What I Expect to End With
 
 By the end of the programme (Wed 16 Dec 2026), I expect to have:
 
@@ -222,7 +256,7 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 
 ---
 
-## 7. Expected Deliverables
+## 8. Expected Deliverables
 
 | Deliverable | Description |
 |---|---|
@@ -231,11 +265,12 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 | Dashboard | Web interface for real-time monitoring and alerts |
 | Documentation | Full technical documentation, setup guide and code repository |
 | Business model page | Completed Business Model Canvas + positioning sentence (Session 7) |
+| Pricing & cash plan | Provisional pricing, unit economics & 12-month cash plan (Session 8) |
 | Final presentation | Slides and live demo for the capstone review |
 
 ---
 
-## 8. My Personal Task List
+## 9. My Personal Task List
 
 ### Before Friday 6 November
 
@@ -275,7 +310,7 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 
 ---
 
-## 9. Session Tracker
+## 10. Session Tracker
 
 Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
@@ -288,7 +323,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 5 | Fri 20 Nov | AI Foundations for Climate Founders | Completed *AI for Business Professionals* (HP LIFE) & *AI Fundamentals: Core Concepts & Principles* (HP AI Foundry / edX); certificates prepared | ✅ Done | — |
 | 6 | Wed 25 Nov | Credible impact claims and measurement | Impact section with two indicators, three-timestamp trial log, matched baseline endpoints | ✅ Done | `sessions/06-impact-claims-and-measurement/` |
 | 7 | Fri 27 Nov | Business model and customer value (Dr Amani Mohamed Ali; guest Paula Quintas) | Business Model Canvas (9 blocks), positioning sentence, three circled riskiest assumptions | ✅ Done | `sessions/07-business-model/` |
-| 8 | Wed 2 Dec | Pricing and minimum viable cash plan | Provisional price, unit economics and 12-month cash plan | ⬜ Not started | — |
+| 8 | Wed 2 Dec | Pricing and minimum viable cash plan (guests Naim Keruwala & Hossam Emam) | Provisional pricing schedule (CapEx/OpEx split), unit economics & margins, and 12-month minimum viable cash plan | ✅ Done | `sessions/08-pricing-and-cash-plan/README.md` |
 | 9 | Fri 4 Dec | Milestone-based funding strategy | Milestone-and-funding page with two funding routes | ⬜ Not started | — |
 | 10 | Wed 9 Dec | Regulatory and market entry screening | Market-entry screening page | ⬜ Not started | — |
 | 11 | Fri 11 Dec | IP decisions and priority risks | IP-and-risk page; first complete pitch draft | ⬜ Not started | — |
@@ -298,7 +333,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
 ---
 
-## 10. Key Dates
+## 11. Key Dates
 
 | Item | Date |
 |---|---|
@@ -312,7 +347,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
 ---
 
-## 11. Contacts
+## 12. Contacts
 
 ### Programme
 
@@ -334,7 +369,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
 ---
 
-## 12. Repository Structure
+## 13. Repository Structure
 
 ```text
 .
@@ -368,6 +403,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 │   │   ├── Climate_Business_Case_HP.pptx
 │   │   └── PQ_27NOV_UNDP_CFT.pdf
 │   ├── 08-pricing-and-cash-plan/
+│   │   └── README.md
 │   ├── 09-milestone-and-funding/
 │   ├── 10-market-entry-screening/
 │   ├── 11-ip-and-risk/
@@ -421,7 +457,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 
 ---
 
-## 13. Progress Log
+## 14. Progress Log
 
 | Date | Update |
 |---|---|
@@ -434,15 +470,18 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 18-Nov-2026 | ✅ **Session 4 complete.** Trainer: Prof. Afonso Zinga. Ranked assumptions with harmonised labels — **A1 Technical (25), A2 Mesh relay (20), A3 Dispatcher (20), A4 Viability (16)**; predefined 30-trial mix with fog/dust/haze negatives; precedence rule for mixed results; three-timestamp scheme (T_event, T_detect, T_deliver, T_decide). Produced `sessions/04-riskiest-assumption/README.md` and `assumption-map.md`. |
 | 20-Nov-2026 | ✅ **Session 5 complete.** Lead Trainer: Mohammed Abdelaziz. Completed *AI for Business Professionals* (HP LIFE) and *AI Fundamentals: Core Concepts & Principles* (HP AI Foundry / edX) with certificates prepared. |
 | 25-Nov-2026 | ✅ **Session 6 complete.** Trainer: Dr Amani Mohamed Ali. Two impact indicators (Detection-to-Alert Time in minutes; Hectares Burned per Event); three-timestamp trial log (T_obs → T_detect → T_receipt); matched baseline endpoints; ranger estimates separated from timestamped records; climate claim labelled **Expected**. Produced `sessions/06-impact-claims-and-measurement/README.md`. |
-| 27-Nov-2026 | ✅ **Session 7 complete.** Trainers: Dr Amani Mohamed Ali (Business model and customer value), guest speaker **Paula Quintas** (*What we plan, what we do, and how we adapt along the way: climate innovation cases from Brazil*). Completed HP LIFE *Business Models for Entrepreneurs*. Produced the **Business Model Canvas** (9 blocks, filled in the HP LIFE order 1→9), a **positioning sentence**, and **three circled riskiest assumptions** (A1 Technical, A3 Demand, A4 Viability). Revenue model set as hardware sale + annual monitoring subscription + donor-funded deployments; cost structure driven by node BOM, assembly, deployment, model development and support. These feed directly into Session 8 (pricing and 12-month cash plan). Produced `sessions/07-business-model/README.md`, `business-model-canvas.md` and `positioning-sentence.md`. |
+| 27-Nov-2026 | ✅ **Session 7 complete.** Trainers: Dr Amani Mohamed Ali (Business model and customer value), guest speaker **Paula Quintas** (*What we plan, what we do, and how we adapt along the way: climate innovation cases from Brazil*). Completed HP LIFE *Business Models for Entrepreneurs*. Produced the **Business Model Canvas** (9 blocks, filled in the HP LIFE order 1→9), a **positioning sentence**, and **three circled riskiest assumptions** (A1 Technical, A3 Demand, A4 Viability). |
 | 28-Nov-2026 | **README v1.7** — Session 7 marked complete, Canvas and positioning sentence added, tracker/repository structure updated, version number and date added. |
+| 02-Dec-2026 | ✅ **Session 8 complete.** Guest speakers: **Naim Keruwala** (Regional Director, South & West Asia, C40 Cities) & **Hossam Emam** (*Urban Climate Resilience and Energy Pilots*). Grounded hardware pricing in local Syrian BOM costs (**$40 Edge COGS / $50 price**, **$28 Backbone COGS / $35 price**; 20% gross margin), split CapEx ($450 Starter Pilot Kit; $4,800 25-node cluster at 33.3% contribution margin) from recurring OpEx ($900/yr MaaS at 40% gross margin; 34.4% blended Year-1 margin; 3.8:1 3-year LTV:CAC), and built a lean Grant/Pilot-Led 12-month cash plan ($1,500 opening, $32,700 inflows, $25,250 outflows, $11,650 closing). Produced `sessions/08-pricing-and-cash-plan/README.md`. |
+| 03-Dec-2026 | **README v1.8** — Session 8 marked complete, local Syrian node pricing aligned across sections, Section 6 (Pricing, Unit Economics & 12-Month Cash Plan) added, and Session Tracker, Repository Structure, Progress Log, and Change Log updated. |
 
 ---
 
-## 14. Change Log
+## 15. Change Log
 
 | Version | Date | Change |
 |---|---|---|
 | 1.0–1.5 | Nov 2026 | Initial repository, venture pivot, Sessions 1–6 outputs |
 | 1.6 | 25-Nov-2026 | Session 6 v1.1: three timestamps, matched baseline endpoints, separate estimates |
-| 1.7 | 28/11/2026 | Session 7 complete: Business Model Canvas section, positioning sentence, three circled assumptions, Session 7 tracker row, repository folders for session 07, progress log entry, version number and change log |
+| 1.7 | 28-Nov-2026 | Session 7 complete: Business Model Canvas section, positioning sentence, three circled assumptions, Session 7 tracker row, repository folders for session 07, progress log entry, version number and change log |
+| 1.8 | 02-Dec-2026 | Session 8 complete: aligned local Syrian hardware COGS/prices ($40/$50 Edge, $28/$35 Backbone), added Section 6 (Pricing, Unit Economics, Profit Margins & 12-Month Cash Plan summary), marked Session 8 ✅ Done in tracker, updated repository structure and progress log |
