@@ -15,6 +15,10 @@ Personal documentation repository for my participation in the **Climate Founders
 
 **Status:** 🔄 In progress — Sessions 2–9 complete, MVP test design ready, pilot plan drafted, customer discovery underway
 
+**Version:** 1.9
+
+**Last Updated:** 05/12/2026
+
 ---
 
 ## 1. About the Programme
