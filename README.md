@@ -11,13 +11,13 @@ Personal documentation repository for my participation in the **Climate Founders
 
 **Venture:** SentinelMesh — a solar-powered, self-healing IoT mesh for independent environmental monitoring in remote Syria
 
-**Programme dates:** Fri 6 Nov – Wed 16 Dec 2026
+**Programme dates:** Fri 6 Nov – Fri 18 Dec 2026
 
-**Status:** 🔄 In progress — Sessions 2–9 complete, MVP test design ready, pilot plan drafted, customer discovery underway
+**Status:** 🔄 In progress — Sessions 1–10 complete, Session 11 underway, pitch drafted, MVP test design ready, pilot plan drafted
 
-**Version:** 1.9
+**Version:** 2.0
 
-**Last Updated:** 05/12/2026
+**Last Updated:** 11/12/2026
 
 ---
 
@@ -39,23 +39,23 @@ Over seven weeks, participants take a climate idea or early venture from a clear
 | Programme coordination | Halit Duran, PhD — Entrepreneurship Research and Partnerships Analyst, UNDP ICPSD |
 | Lead Trainer | Mohammed Abdelaziz |
 | Trainer | Prof. Afonso Zinga |
-| Guest Trainers | Dr. Amani Mohamed Ali (Climate Impact & Theory of Change) <br> Dr. Omar Elhosseiny Elnady (Pilot Design & Measurement) |
-| Guest contributors | Climate and investment specialists (masterclasses from Week 2); jury of mentors, incubator managers and climate specialists at Demo Day |
+| Guest Trainers | Dr. Amani Mohamed Ali (Climate Impact & Theory of Change) <br> Dr. Omar Elhosseiny Elnady (Pilot Design & Measurement) <br> Rania Moheeb (Pitch) |
+| Guest contributors | Ahmed Hafez, Thiago Souza da Costa, Ahmed Ragab Alkotby, Paula Quintas, Naim Keruwala, Hossam Emam |
 | Optional learning partner | HP LIFE (free self-paced courses, own certificates) |
 
 ### Programme format
 
-- **13 live sessions** of 2 hours, Wednesdays and Fridays, 15:00–17:00 Istanbul time (UTC+3). Session 13 is on Monday 14 December.
+- **12 live sessions** of 2 hours, Wednesdays and Fridays, 15:00–17:00 Istanbul time (UTC+3). 
 - **Weekly outputs**, each becoming a section of the venture workbook.
 - **Three individual 60-minute mentoring sessions** per venture (Rounds: 9–13 Nov, 23–27 Nov, 7–11 Dec).
 - **Guest masterclasses** from Week 2.
-- **Demo Day** on Wed 16 Dec 2026: 4-minute pitch + 3 minutes of jury Q&A.
+- **Demo Day** on Fri 18 Dec 2026: 4-minute pitch + 3 minutes of jury Q&A.
 
 ### Certificate requirements
 
 Issued after Demo Day only if **all three** are met:
 
-- [x] Attend at least **8 of 13** live sessions (recordings do not count)
+- [x] Attend at least **8 of 12** live sessions (recordings do not count)
 - [ ] Submit **all weekly outputs** + final workbook, pitch deck and 90-day action plan by **Tue 15 Dec**
 - [ ] Complete at least **2 of 3** mentoring sessions
 
@@ -106,7 +106,7 @@ Forest protection agencies in Syria — specifically the **Ministry of Emergency
 |---|---|
 | Microcontroller | ESP32 / ESP32-CAM |
 | Mesh protocol | ESP-MESH (or LoRa mesh for longer range) |
-| AI framework | TensorFlow Lite for Microcontrollers (YOLOv8n / TinyYOLO) |
+| AI framework | TensorFlow Lite for Microcontrollers (YOLOv26n / TinyYOLO) |
 | Sensors | DHT22, soil moisture, LDR, MQ-2 (smoke) |
 | Power | Solar panel (5–10 W), LiFePO4 battery, charge controller |
 | Dashboard | Web app (Flask/Django) or Power BI |
@@ -136,7 +136,7 @@ A single Edge Node with the antenna module can transmit approximately 1 km to a 
 
 ## 5. What I Expect to End With
 
-By the end of the programme (Wed 16 Dec 2026), I expect to have:
+By the end of the programme (Fri 18 Dec 2026), I expect to have:
 
 1. A **complete venture workbook** — one section per session, built on real customer evidence.
 2. A **validated problem and customer segment** — a primary user (forest rangers / environmental agencies) with an evidence log of interviews.
@@ -161,13 +161,13 @@ By the end of the programme (Wed 16 Dec 2026), I expect to have:
 ### Mentoring
 - [x] Book Round 1 session (9–13 Nov)
 - [x] Book Round 2 session (23–27 Nov)
-- [ ] Book Round 3 session (7–11 Dec)
+- [x] Book Round 3 session (7–11 Dec)
 - [ ] Prepare materials + 2 concrete questions before each session
 
 ### Final submission & Demo Day
-- [ ] Upload first complete pitch draft before Session 13 (Mon 14 Dec)
-- [ ] Submit final workbook, pitch deck and 90-day action plan by **Tue 15 Dec**
-- [ ] Pitch at Demo Day — **Wed 16 Dec**
+- [ ] Upload first complete pitch draft before Session 12 (Wed 16 Dec)
+- [ ] Submit final workbook, pitch deck and 90-day action plan by **Tue 15 Dec** *(Confirm deadline with programme team)*
+- [ ] Pitch at Demo Day — **Fri 18 Dec**
 
 ---
 
@@ -183,13 +183,13 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 4 | Wed 18 Nov | Riskiest assumption and MVP test design: follow-up | Prof. Afonso Zinga | Ranked 3 assumptions & test plan | ✅ Done | `sessions/04-impact-baseline/` |
 | 5 | Fri 20 Nov | AI Foundations for Climate Founders | Mohammed Abdelaziz | Completed HP LIFE & HP AI Foundry courses | ✅ Done | `sessions/05-AI Foundations for Climate Founders/` |
 | 6 | Wed 25 Nov | Credible impact claims and measurement | Dr. Amani Mohamed Ali | Impact section with two indicators | ✅ Done | `sessions/06-impact-claims-and-measurement/` |
-| 7 | Fri 27 Nov | Business model and customer value | Dr. Amani Mohamed Ali, Paula Quintas (guest) | Business model canvas & positioning sentence | ✅ Done | `sessions/07-business-model/` |
-| 8 | Wed 2 Dec | Urban Climate Resilience and Energy Pilots | Naim Keruwala (guest) | Provisional price, unit economics, 12-month cash plan | ✅ Done | `sessions/08-pricing-and-cash-plan/` |
+| 7 | Fri 27 Nov | Business model and customer value | Dr. Amani Mohamed Ali, Paula Quintas | Business model canvas & positioning sentence | ✅ Done | `sessions/07-business-model/` |
+| 8 | Wed 2 Dec | Urban Climate Resilience and Energy Pilots | Naim Keruwala | Provisional price, unit economics, 12-month cash plan | ✅ Done | `sessions/08-pricing-and-cash-plan/` |
 | 9 | Fri 4 Dec | Designing a Pilot to Measure Climate Impact & Starting Your Project Plan | Dr. Omar Elhosseiny Elnady, Prof. Afonso Zinga | Project document draft, pilot efficiency case, milestone & funding routes | ✅ Done | `sessions/09-Climate Change Impact Measure Pilot/` |
-| **10** | **Wed 9 Dec** | **Crafting a Winning Pitch** | **Rania Moheeb (trainer), Ahmed Hafez (guest)** | **Pitch structure / slide map** | **⬜ Not started** *(session done — output not yet produced)* | `sessions/10-crafting-a-winning-pitch/` |
-| **11** | **Fri 11 Dec** *(today)* | **Strategic Partnerships and Legal Foundations for Climate Ventures** | **Thiago Souza da Costa, Ahmed Ragab Alkotby (guests)** | **Partnership & legal foundations page** | **🔄 In progress** | `sessions/11-partnerships-and-legal/` |
-| **12** | **Wed 16 Dec** | **Pitch rehearsal and the next 90 days** | Mohammed Abdelaziz | Revision list and 90-day action plan | ⬜ Not started | `sessions/12-pitch-rehearsal/` |
-| — | **Fri 18 Dec** | **Demo Day** | UNDP Jury | Live pitch | ⬜ Not started | — |
+| 10 | Wed 9 Dec | Crafting a Winning Pitch | Rania Moheeb, Ahmed Hafez | 2-minute pitch framework, 3 hooks, pitch draft | ✅ Done | `sessions/10-crafting-a-winning-pitch/` |
+| 11 | Fri 11 Dec | Strategic Partnerships and Legal Foundations for Climate Ventures | Thiago Souza da Costa, Ahmed Ragab Alkotby | Partnership & legal foundations page | 🔄 In progress | `sessions/11-partnerships-and-legal/` |
+| 12 | Wed 16 Dec | Pitch rehearsal and the next 90 days | Mohammed Abdelaziz | Revision list and 90-day action plan | ⬜ Not started | `sessions/12-pitch-rehearsal/` |
+| — | Fri 18 Dec | **Demo Day** | UNDP Jury | Live pitch | ⬜ Not started | — |
 
 ---
 
@@ -198,8 +198,8 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | Item | Date |
 |---|---|
 | Mentoring Round 3 | 7–11 Dec 2026 |
-| Final submission | Tue 15 Dec 2026 |
-| Demo Day | Wed 16 Dec 2026 |
+| Final submission | Tue 15 Dec 2026 *(TBC)* |
+| Demo Day | Fri 18 Dec 2026 |
 
 ---
 
@@ -271,10 +271,16 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 │   ├── 09-Climate Change Impact Measure Pilot/
 │   │   ├── certificates_AhmadDeeb.pdf
 │   │   └── README.md
-│   └── 10-10-crafting-a-winning-pitch/
-│       ├── Preparing for Demo Day.pptx
-│       └── Two-Minute Pitch Lab Workshop.pptx
-│
+│   ├── 10-crafting-a-winning-pitch/
+│   │   ├── Preparing for Demo Day.pptx
+│   │   ├── README.md
+│   │   ├── SentinelMesh UNDP ICPSD Demo Day Pitch Deck_V0.1.pdf
+│   │   ├── SentinelMesh UNDP ICPSD Demo Day Pitch Deck_V0.1.pptx
+│   │   └── Two-Minute Pitch Lab Workshop.pptx
+│   ├── 11-partnerships-and-legal/
+│   │   └── README.md
+│   └── 12-pitch-rehearsal/
+│       └── README.md
 ├── mentoring/
 │   ├── round-1/
 │   ├── round-2/
@@ -325,6 +331,8 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 1.4 | 18-Nov-2026 | ✅ **Session 4 complete.** Trainer: Prof. Afonso Zinga. Ranked assumptions with harmonised labels — **A1 Technical (25), A2 Mesh relay (20), A3 Dispatcher (20), A4 Viability (16)**; predefined 30-trial mix with fog/dust/haze negatives; precedence rule for mixed results; three-timestamp scheme (T_event, T_detect, T_deliver, T_decide). Produced `sessions/04-riskiest-assumption/README.md` and `assumption-map.md`. |
 | 1.5 | 20-Nov-2026 | ✅ **Session 5 complete.** Lead Trainer: Mohammed Abdelaziz. Completed *AI for Business Professionals* (HP LIFE) and *AI Fundamentals: Core Concepts & Principles* (HP AI Foundry / edX) with certificates prepared. |
 | 1.6 | 25-Nov-2026 | ✅ **Session 6 complete.** Trainer: Dr Amani Mohamed Ali. Two impact indicators (Detection-to-Alert Time in minutes; Hectares Burned per Event); three-timestamp trial log (T_obs → T_detect → T_receipt); matched baseline endpoints; ranger estimates separated from timestamped records; climate claim labelled **Expected**. Produced `sessions/06-impact-claims-and-measurement/README.md`. |
-| 1.7 |27-Nov-2026 | ✅ **Session 7 complete.** Trainers: Dr Amani Mohamed Ali (Business model and customer value), guest speaker **Paula Quintas** (*What we plan, what we do, and how we adapt along the way: climate innovation cases from Brazil*). Completed HP LIFE *Business Models for Entrepreneurs*. Produced the **Business Model Canvas** (9 blocks, filled in the HP LIFE order 1→9), a **positioning sentence**, and **three circled riskiest assumptions** (A1 Technical, A3 Demand, A4 Viability).  **README v1.7** — Session 7 marked complete, Canvas and positioning sentence added, tracker/repository structure updated, version number and date added. |
-| 1.8 |02-Dec-2026 | ✅ **Session 8 complete.** Guest speakers: **Naim Keruwala** (Regional Director, South & West Asia, C40 Cities) & **Hossam Emam** (*Urban Climate Resilience and Energy Pilots*). Grounded hardware pricing in local Syrian BOM costs (**$40 Edge COGS / $50 price**, **$28 Backbone COGS / $35 price**; 20% gross margin), split CapEx ($450 Starter Pilot Kit; $4,800 25-node cluster at 33.3% contribution margin) from recurring OpEx ($900/yr MaaS at 40% gross margin; 34.4% blended Year-1 margin; 3.8:1 3-year LTV:CAC), and built a lean Grant/Pilot-Led 12-month cash plan ($1,500 opening, $32,700 inflows, $25,250 outflows, $11,650 closing). Produced `sessions/08-pricing-and-cash-plan/README.md`.  **README v1.8** — Session 8 marked complete, local Syrian node pricing aligned across sections, Section 6 (Pricing, Unit Economics & 12-Month Cash Plan) added, and Session Tracker, Repository Structure, Progress Log, and Change Log updated. |
-| 1.9 |04-Dec-2026 | ✅ **Session 9 complete.** Guest speakers Dr. Omar Elhosseiny Elnady and Prof. Afonso Zinga. Drafted the project document. Answered the business task: identified the next critical milestone (A1 Smoke Detection Field Test) and compared two realistic funding routes (UNDP Syria Tender vs. Climate Tech Grants). Completed HP LIFE courses *Basics of Finance* and *Sales Forecasting*. Produced `sessions/09-Climate Change Impact Measure Pilot/README.md`. |
+| 1.7 | 27-Nov-2026 | ✅ **Session 7 complete.** Trainers: Dr Amani Mohamed Ali (Business model and customer value), guest speaker **Paula Quintas** (*What we plan, what we do, and how we adapt along the way: climate innovation cases from Brazil*). Completed HP LIFE *Business Models for Entrepreneurs*. Produced the **Business Model Canvas** (9 blocks, filled in the HP LIFE order 1→9), a **positioning sentence**, and **three circled riskiest assumptions** (A1 Technical, A3 Demand, A4 Viability).  **README v1.7** — Session 7 marked complete, Canvas and positioning sentence added, tracker/repository structure updated, version number and date added. |
+| 1.8 | 02-Dec-2026 | ✅ **Session 8 complete.** Guest speakers: **Naim Keruwala** (Regional Director, South & West Asia, C40 Cities) & **Hossam Emam** (*Urban Climate Resilience and Energy Pilots*). Grounded hardware pricing in local Syrian BOM costs (**$40 Edge COGS / $50 price**, **$28 Backbone COGS / $35 price**; 20% gross margin), split CapEx ($450 Starter Pilot Kit; $4,800 25-node cluster at 33.3% contribution margin) from recurring OpEx ($900/yr MaaS at 40% gross margin; 34.4% blended Year-1 margin; 3.8:1 3-year LTV:CAC), and built a lean Grant/Pilot-Led 12-month cash plan ($1,500 opening, $32,700 inflows, $25,250 outflows, $11,650 closing). Produced `sessions/08-pricing-and-cash-plan/README.md`.  **README v1.8** — Session 8 marked complete, local Syrian node pricing aligned across sections, Section 6 (Pricing, Unit Economics & 12-Month Cash Plan) added, and Session Tracker, Repository Structure, Progress Log, and Change Log updated. |
+| 1.9 | 04-Dec-2026 | ✅ **Session 9 complete.** Guest speakers Dr. Omar Elhosseiny Elnady and Prof. Afonso Zinga. Drafted the project document. Answered the business task: identified the next critical milestone (A1 Smoke Detection Field Test) and compared two realistic funding routes (UNDP Syria Tender vs. Climate Tech Grants). Completed HP LIFE courses *Basics of Finance* and *Sales Forecasting*. Produced `sessions/09-Climate Change Impact Measure Pilot/README.md`. |
+| 2.0 | 11-Dec-2026 | ✅ **Session 10 complete.** Trainers: Rania Moheeb (Session Trainer) and Ahmed Hafez (Guest Speaker). Completed the pitch framework and market-readiness training.  <br>**Homework Task 1 (Project Plan):** Updated the `docs/project-document.md`, ensuring the climate problem, target customer, proposed solution, and evidence (from Sessions 2–9) are clearly and cohesively explained. <br>**Homework Task 2 (Pitch Draft):** Drafted the first version of the 5-minute Demo Day pitch deck using the "Preparing for Demo Day" slides. Structured the narrative to open with the climate problem, present the solution, showcase evidence, explain the revenue model, and close with a clear ask. <br>Produced `sessions/10-crafting-a-winning-pitch/README.md`, updated `project-document.md`, and generated the initial `SentinelMesh UNDP ICPSD Demo Day Pitch Deck_V0.1.pptx/.pdf`. **README v2.0** — Session 10 marked complete, dates and tracker aligned with the actual schedule (Session 11 partnership/legal, Session 12 pitch rehearsal, Demo Day on 18 Dec), repository structure updated with new pitch files. |
+```
