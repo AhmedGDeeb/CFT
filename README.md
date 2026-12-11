@@ -183,15 +183,13 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 4 | Wed 18 Nov | Riskiest assumption and MVP test design: follow-up | Prof. Afonso Zinga | Ranked 3 assumptions & test plan | ✅ Done | `sessions/04-impact-baseline/` |
 | 5 | Fri 20 Nov | AI Foundations for Climate Founders | Mohammed Abdelaziz | Completed HP LIFE & HP AI Foundry courses | ✅ Done | `sessions/05-AI Foundations for Climate Founders/` |
 | 6 | Wed 25 Nov | Credible impact claims and measurement | Dr. Amani Mohamed Ali | Impact section with two indicators | ✅ Done | `sessions/06-impact-claims-and-measurement/` |
-| 7 | Fri 27 Nov | Business model and customer value | Mohammed Abdelaziz | Business model canvas & positioning sentence | ✅ Done | `sessions/07-business-model/` |
-| 8 | Wed 2 Dec | Pricing and minimum viable cash plan | Prof. Afonso Zinga | Provisional price, unit economics, 12-month cash plan | ✅ Done | `sessions/08-pricing-and-cash-plan/` |
+| 7 | Fri 27 Nov | Business model and customer value | Dr. Amani Mohamed Ali, Paula Quintas (guest) | Business model canvas & positioning sentence | ✅ Done | `sessions/07-business-model/` |
+| 8 | Wed 2 Dec | Urban Climate Resilience and Energy Pilots | Naim Keruwala (guest) | Provisional price, unit economics, 12-month cash plan | ✅ Done | `sessions/08-pricing-and-cash-plan/` |
 | 9 | Fri 4 Dec | Designing a Pilot to Measure Climate Impact & Starting Your Project Plan | Dr. Omar Elhosseiny Elnady, Prof. Afonso Zinga | Project document draft, pilot efficiency case, milestone & funding routes | ✅ Done | `sessions/09-Climate Change Impact Measure Pilot/` |
-| 10 | Wed 9 Dec | Market entry screening | *TBC* | Market-entry screening page | ⬜ Not started | `sessions/10-market-entry-screening/` |
-| 11 | Fri 11 Dec | Milestone-based funding strategy | *TBC* | Milestone-and-funding page with two funding routes | ⬜ Not started | `sessions/11-milestone-and-funding/` |
-| 12 | Mon 14 Dec | IP decisions and priority risks | *TBC* | IP-and-risk page; first complete pitch draft | ⬜ Not started | `sessions/12-ip-and-risk/` |
-| 13 | Tue 15 Dec | Pitch rehearsal and the next 90 days | Mohammed Abdelaziz | Revision list and 90-day action plan | ⬜ Not started | `sessions/13-pitch-rehearsal/` |
-| — | Tue 15 Dec | Final submission (no live session) | — | Workbook, pitch deck and 90-day action plan | ⬜ Not started | — |
-| — | Wed 16 Dec | **Demo Day** | UNDP Jury | Live pitch | ⬜ Not started | — |
+| **10** | **Wed 9 Dec** | **Crafting a Winning Pitch** | **Rania Moheeb (trainer), Ahmed Hafez (guest)** | **Pitch structure / slide map** | **⬜ Not started** *(session done — output not yet produced)* | `sessions/10-crafting-a-winning-pitch/` |
+| **11** | **Fri 11 Dec** *(today)* | **Strategic Partnerships and Legal Foundations for Climate Ventures** | **Thiago Souza da Costa, Ahmed Ragab Alkotby (guests)** | **Partnership & legal foundations page** | **🔄 In progress** | `sessions/11-partnerships-and-legal/` |
+| **12** | **Wed 16 Dec** | **Pitch rehearsal and the next 90 days** | Mohammed Abdelaziz | Revision list and 90-day action plan | ⬜ Not started | `sessions/12-pitch-rehearsal/` |
+| — | **Fri 18 Dec** | **Demo Day** | UNDP Jury | Live pitch | ⬜ Not started | — |
 
 ---
 
@@ -238,38 +236,45 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 │       └── sentinelmesh-logo.svg
 ├── sessions/
 │   ├── 01-problem-and-customer/
-│   │   └── README.md (or problem-and-customer.md)
+│   │   └── 60-second-intro.md
 │   ├── 02-customer-discovery/
+│   │   ├── .context.txt
+│   │   ├── Climate_Action_Categories_Session_2.pdf
+│   │   ├── evidence-log.md
+│   │   ├── interview-guide.md
 │   │   ├── README.md
-│   │   ├── value-proposition.md
-│   │   └── interview-guide.md
+│   │   └── value-proposition.md
 │   ├── 03-mvp-test-plan/
-│   │   └── README.md
-│   ├── 04-impact-baseline/
+│   │   ├── .README.md
+│   │   ├── .todo
 │   │   ├── README.md
+│   │   ├── Session_3_Climate_Action_Categories_Continued.pdf
+│   │   └── Session_3_Riskiest_Assumption_and_MVP.pdf
+│   ├── 04-impact-baseline/
 │   │   ├── assumption-map.md
-│   │   └── baseline-worksheet.md
+│   │   ├── README.md
+│   │   └── Session_4_Riskiest_Assumption_and_MVP.pdf
 │   ├── 05-AI Foundations for Climate Founders/
-│   │   ├── certificates_AhmadDeeb.pdf (AI for Business Professionals* & AI Fundamentals: Core Concepts & Principles)
+│   │   ├── certificates_AhmadDeeb.pdf
 │   │   └── Session_5_AI_Foundations.pdf
 │   ├── 06-impact-claims-and-measurement/
+│   │   ├── Prove Your Impact.pptx
 │   │   └── README.md
 │   ├── 07-business-model/
-│   │   ├── README.md
-│   │   └── business-model-canvas.md
+│   │   ├── Business Models for Entrepreneurs-HP.pptx
+│   │   ├── Climate_Business_Case_HP.pptx
+│   │   ├── PQ_27NOV_UNDP_CFT.pdf
+│   │   └── README.md
 │   ├── 08-pricing-and-cash-plan/
+│   │   ├── From Climate Ideas to City Solutions - Naim Keruwala.pdf
 │   │   └── README.md
 │   ├── 09-Climate Change Impact Measure Pilot/
-│   │   ├── README.md (pilot plan, milestone & funding routes)
-│   │   └── certificates_AhmadDeeb.pdf (Basics of Finance & Sales Forecasting)
-│   ├── 10-market-entry-screening/
+│   │   ├── certificates_AhmadDeeb.pdf
 │   │   └── README.md
-│   ├── 11-milestone-and-funding/
-│   │   └── README.md
-│   ├── 12-ip-and-risk/
-│   │   └── README.md
-│   └── 13-pitch-rehearsal/
-│       └── README.md
+│   └── 10-10-crafting-a-winning-pitch/
+│       ├── Preparing for Demo Day.pptx
+│       └── Two-Minute Pitch Lab Workshop.pptx
+│
 ├── mentoring/
 │   ├── round-1/
 │   ├── round-2/
