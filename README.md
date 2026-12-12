@@ -13,11 +13,11 @@ Personal documentation repository for my participation in the **Climate Founders
 
 **Programme dates:** Fri 6 Nov – Fri 18 Dec 2026
 
-**Status:** 🔄 In progress — Sessions 1–10 complete, Session 11 underway, pitch drafted, MVP test design ready, pilot plan drafted
+**Status:** 🔄 In progress — Sessions 1–11 complete, pitch drafted, MVP test design ready, pilot plan drafted
 
-**Version:** 2.0
+**Version:** 2.1
 
-**Last Updated:** 11/12/2026
+**Last Updated:** 12/12/2026
 
 ---
 
@@ -187,7 +187,7 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 8 | Wed 2 Dec | Urban Climate Resilience and Energy Pilots | Naim Keruwala | Provisional price, unit economics, 12-month cash plan | ✅ Done | `sessions/08-pricing-and-cash-plan/` |
 | 9 | Fri 4 Dec | Designing a Pilot to Measure Climate Impact & Starting Your Project Plan | Dr. Omar Elhosseiny Elnady, Prof. Afonso Zinga | Project document draft, pilot efficiency case, milestone & funding routes | ✅ Done | `sessions/09-Climate Change Impact Measure Pilot/` |
 | 10 | Wed 9 Dec | Crafting a Winning Pitch | Rania Moheeb, Ahmed Hafez | 2-minute pitch framework, 3 hooks, pitch draft | ✅ Done | `sessions/10-crafting-a-winning-pitch/` |
-| 11 | Fri 11 Dec | Strategic Partnerships and Legal Foundations for Climate Ventures | Thiago Souza da Costa, Ahmed Ragab Alkotby | Partnership & legal foundations page | 🔄 In progress | `sessions/11-partnerships-and-legal/` |
+| 11 | Fri 11 Dec | Strategic Partnerships and Legal Foundations for Climate Ventures | Thiago Souza da Costa, Ahmed Ragab Alkotby | Partnership & legal foundations page (IP, contracts, governance) | ✅ Done | `sessions/11-partnerships-and-legal/` |
 | 12 | Wed 16 Dec | Pitch rehearsal and the next 90 days | Mohammed Abdelaziz | Revision list and 90-day action plan | ⬜ Not started | `sessions/12-pitch-rehearsal/` |
 | — | Fri 18 Dec | **Demo Day** | UNDP Jury | Live pitch | ⬜ Not started | — |
 
@@ -335,4 +335,5 @@ Legend: ⬜ Not started · 🔄 In progress · ✅ Done
 | 1.8 | 02-Dec-2026 | ✅ **Session 8 complete.** Guest speakers: **Naim Keruwala** (Regional Director, South & West Asia, C40 Cities) & **Hossam Emam** (*Urban Climate Resilience and Energy Pilots*). Grounded hardware pricing in local Syrian BOM costs (**$40 Edge COGS / $50 price**, **$28 Backbone COGS / $35 price**; 20% gross margin), split CapEx ($450 Starter Pilot Kit; $4,800 25-node cluster at 33.3% contribution margin) from recurring OpEx ($900/yr MaaS at 40% gross margin; 34.4% blended Year-1 margin; 3.8:1 3-year LTV:CAC), and built a lean Grant/Pilot-Led 12-month cash plan ($1,500 opening, $32,700 inflows, $25,250 outflows, $11,650 closing). Produced `sessions/08-pricing-and-cash-plan/README.md`.  **README v1.8** — Session 8 marked complete, local Syrian node pricing aligned across sections, Section 6 (Pricing, Unit Economics & 12-Month Cash Plan) added, and Session Tracker, Repository Structure, Progress Log, and Change Log updated. |
 | 1.9 | 04-Dec-2026 | ✅ **Session 9 complete.** Guest speakers Dr. Omar Elhosseiny Elnady and Prof. Afonso Zinga. Drafted the project document. Answered the business task: identified the next critical milestone (A1 Smoke Detection Field Test) and compared two realistic funding routes (UNDP Syria Tender vs. Climate Tech Grants). Completed HP LIFE courses *Basics of Finance* and *Sales Forecasting*. Produced `sessions/09-Climate Change Impact Measure Pilot/README.md`. |
 | 2.0 | 11-Dec-2026 | ✅ **Session 10 complete.** Trainers: Rania Moheeb (Session Trainer) and Ahmed Hafez (Guest Speaker). Completed the pitch framework and market-readiness training.  <br>**Homework Task 1 (Project Plan):** Updated the `docs/project-document.md`, ensuring the climate problem, target customer, proposed solution, and evidence (from Sessions 2–9) are clearly and cohesively explained. <br>**Homework Task 2 (Pitch Draft):** Drafted the first version of the 5-minute Demo Day pitch deck using the "Preparing for Demo Day" slides. Structured the narrative to open with the climate problem, present the solution, showcase evidence, explain the revenue model, and close with a clear ask. <br>Produced `sessions/10-crafting-a-winning-pitch/README.md`, updated `project-document.md`, and generated the initial `SentinelMesh UNDP ICPSD Demo Day Pitch Deck_V0.1.pptx/.pdf`. **README v2.0** — Session 10 marked complete, dates and tracker aligned with the actual schedule (Session 11 partnership/legal, Session 12 pitch rehearsal, Demo Day on 18 Dec), repository structure updated with new pitch files. |
+| 2.1 | 12-Dec-2026 | ✅ **Session 11 complete.** Guest speakers: Thiago Souza da Costa (*Partnerships for Climate Solutions in Brazil*) and Ahmed Ragab Alkotby (*Legal Foundations and Commercial Agreements*). **Solution delivered:** Documented the venture's legal and IP strategy—deciding on an equal Founders' Agreement with 4-year vesting, assigning all hardware/AI IP to the future legal entity, and setting strict disclosure rules (NDAs for technical partners, Pilot Agreements for government). Defined the top 5 risks (A1 Technical, A2 Mesh Range, A3 Dispatcher Trust, A4 Funding Gap, Procurement/IP Loss) and mapped clear mitigation strategies for each. Produced `sessions/11-partnerships-and-legal/README.md`. **README v2.1** — Session 11 marked complete, version bumped. |
 ```
