@@ -8,9 +8,9 @@
 
 **Author:** Ahmad Deeb, Nimra Afzaal, Sular Albalkhi, Zaid Aldeen Mohammad Kiki
 
-**Version:** 1.1 — updated 08/12/2026 to correct the monthly cash reconciliation (closing cash now equals next month's opening cash; December closing balance is $8,950, matching the annual totals), move the $10,000 grant receipt from April to May per trainer feedback, and add Section 3.3 answering which purchases can be deferred and the residual cash need
+**Version:** 1.2 — updated 13/12/2026 per trainer pre-Demo-Day feedback (added §3.3 Bridge Action Plan naming responsible team members, deadlines, current status, and fallbacks; decided the ~$50 residual funding source; added assumption F6; downgraded F5 to "Pending" pending supplier and field-crew access)
 
-**Status:** ✅ Updated (v1.1)
+**Status:** ✅ Updated (v1.2)
 
 ## Homework Task
 
@@ -175,7 +175,7 @@ Because hardware costs are low ($40 Edge / $28 Backbone) and agency procurement 
 
 3. **Bridge to Session 9 (Milestone-Based Funding Strategy):** Because unit hardware costs are low ($40 Edge / $28 Backbone), SentinelMesh requires only **$1,500** in initial validation capital, **~$2,850** in April bridge cash (or equivalent deferrals), and **$15,000–$25,000** in non-dilutive pilot grant capital to deploy 75 nodes across three corridors — forming Route 1 (climate/humanitarian grants) and Route 2 (municipal/NGO co-financing) for Session 9.
 
-### 3.3 April Bridge: Deferral Options & Residual Cash Need (v1.1)
+### 3.3 April Bridge: Deferral Options & Residual Cash Need (v1.2)
 
 April is the only month where opening cash ($800) plus inflows ($450 starter kit) cannot cover planned outflows ($4,100), producing a **shortfall of $2,850** before the May grant lands. The trainer asked which purchases could be deferred and how much cash would still be needed. The options are set out below; the recommended plan is the **Defensible subset**.
 
@@ -194,7 +194,17 @@ April is the only month where opening cash ($800) plus inflows ($450 starter kit
 
 **Effect on the annual cash plan:** the deferrals do **not** change the annual inflow/outflow totals — they shift **$2,800 of April outflows into May**. The annual closing cash remains **$8,950**, and the May closing balance rises from $3,900 to **$6,700** (April closing becomes **−$50** rather than −$2,850). The team should record this as a **timing shift, not a cost change**, and confirm the supplier will accept May delivery against the April order.
 
-**Recommended action before Demo Day:** confirm with the component supplier that the $1,900 BOM batch can be ordered in April with payment/delivery in May, and confirm the field crew can shift the survey by ~3 weeks without losing the site permission.
+**Bridge Action Plan (v1.2 — Pre-Demo-Day Status: Not Yet Started; Owner and Dates Assigned):** The recommended deferral plan ($2,800 freed in April) depends on two external confirmations we have **not yet obtained** because local supplier and site access is still being arranged. To close the trainer's ask without overclaiming, the actions below are **assigned, dated, and openly marked as pending** — they are the first tasks in the 90-day plan, not completed facts.
+
+| Action | Owner | Deadline | Current Status | Fallback if unresolved by deadline |
+|---|---|---|---|---|
+| **1. Supplier terms:** Ask the local Damascus component supplier to accept an April order with May payment/delivery for the $1,900 BOM batch | Ahmad Deeb | **16 Dec 2026** (before Demo Day) | **Not started — supplier contact being arranged** | Reduce April BOM to $900 (critical path: 2 Edge + 1 Backbone) and order balance in May |
+| **2. Field crew shift:** Confirm the 3-person survey crew can move the April site survey ~3 weeks into May without losing site permission | Sular Albalkhi | **16 Dec 2026** (before Demo Day) | **Not started — site permission still in progress** | Keep April survey, accept $950 residual gap (see below) |
+| **3. Residual ~$50 gap:** Cover from an Ahmad Deeb zero-interest founder advance, drawn against the existing $1,500 reserve (book-keeping allocation, not new external cash) | Ahmad Deeb | **15 Apr 2027** (recorded at April cash close; repaid from M5 May grant) | **Decided — recorded as a liability** | If the founder advance is not needed (fallback 1 succeeds), the $50 stays in reserve |
+
+**Honest framing for Demo Day:** The pitch should say *"Our April bridge depends on two supplier and field-crew confirmations we are actively pursuing this month; if either fails, we have a documented fallback — reduce the BOM to $900 or accept a $950 gap covered by a short founder loan. The residual $50 is already inside our reserve; we have decided Ahmad Deeb will formally allocate it."* This is a **plan with named owners, dates, and fallbacks**, not a claim of confirmation.
+
+**Recommended action before Demo Day:** confirm with the component supplier that the $1,900 BOM batch can be ordered in April with payment/delivery in May, and confirm the field crew can shift the survey by ~3 weeks without losing the site permission. *(Status: not yet started — see Bridge Action Plan table above.)*
 
 ---
 
@@ -206,7 +216,8 @@ April is the only month where opening cash ($800) plus inflows ($450 starter kit
 | **F2 (A4)** | Agency CapEx vs. OpEx budget split & same-cycle approval | $4,800 CapEx + $900/yr OpEx per cluster | **Unverified — Pending Procurement Check** | Log procurement officer feedback when access permits; keep grant-first base case until confirmed |
 | **F3** | Donor multi-cluster pilot grant size & tranche timing | $18,000 ($10k **M5** + $8k M7) | **Provisional** | Map active UNDP/ICPSD, IFRC, and climate adaptation grant calls in Session 9 |
 | **F4** | Field deployment & UXO/safety transport cost per cluster | $1,350 per 25-node cluster | **Provisional** | Refine after first 2-node 400 m NLOS field test in coastal/mountain terrain |
-| **F5** | April bridge / deferral feasibility (supplier + field crew) | $2,800 deferred (BOM + deployment) → ~$50 residual | **Provisional — Pending Supplier Confirmation** | Confirm supplier accepts May payment/delivery and field crew can shift survey ~3 weeks |
+| **F5** | April bridge / deferral feasibility (supplier + field crew) | $2,800 deferred (BOM + deployment) → ~$50 residual | **Pending — not yet confirmed; owner and deadline assigned** | Ahmad Deeb (supplier) and Sular Albalkhi (field crew) to confirm by 16 Dec 2026; fallback documented in §3.3 |
+| **F6** | Residual ~$50 April bridge funding source | Ahmad Deeb zero-interest founder advance (against existing reserve; repaid from M5 May grant) | **Decided — owner and timing recorded** | Record the advance at the 15 Apr 2027 cash close; flag as liability until repaid in May |
 
 ---
 
@@ -216,3 +227,4 @@ April is the only month where opening cash ($800) plus inflows ($450 starter kit
 | ----- | ----- | ----- |
 | 1.0 | 03/12/2026 | Anchored hardware pricing and unit economics to local Syrian component costs (**$15 ESP32-CAM**, **$40 Edge COGS / $50 price**, **$28 Backbone COGS / $35 price**); introduced a **$450 Starter Pilot Kit** (4 nodes) and scaled down the 25-node turnkey cluster to **$4,800 CapEx + $900/yr MaaS OpEx**; set the 12-month cash plan ($1,500 opening cash, $32,700 inflows, $25,250 outflows, $11,650 closing cash) |
 | 1.1 | 08/12/2026 | Per trainer feedback: corrected the monthly cash reconciliation so each month's closing cash equals the next month's opening cash (December closing now **$8,950**, matching annual totals `$1,500 + $32,700 − $25,250`); moved the **$10,000 grant receipt from April to May**; added **Section 3.3 April Bridge & Deferral Options** answering which purchases can be deferred (recommended: BOM $1,900 + field deployment $900 = $2,800) and the residual cash need (**~$50** under the recommended plan, ~$950 if field deployment is kept); updated §3.2 spend gates (Gate 3 now M5), runway statement (April deficit noted), and §3 narrative (grant M4→M5); added assumption F5 for the bridge feasibility |
+| 1.2 | 13/12/2026 | Per trainer pre-Demo-Day feedback: added **§3.3 Bridge Action Plan** with a table naming owners (Ahmad Deeb for supplier terms, Sular Albalkhi for field crew), deadlines (**16 Dec 2026** for both), **current status (not yet started — access still being arranged)**, and a documented fallback for each; decided the **~$50 residual funding source** (Ahmad Deeb zero-interest founder advance on 15 Apr 2027, drawn against the existing reserve, repaid from M5 May grant); reframed the Demo Day framing to be honest about pending confirmations; added assumption **F6** and downgraded **F5 to "Pending"** |
